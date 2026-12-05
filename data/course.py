@@ -14,3 +14,10 @@
 # "cap"        : int
 # "sections"   : list list class_time
 # "prereqs"    : list str
+
+# COURSE OUTPUT
+# -------------
+# "id"       : str
+# "title"    : str
+# "size"     : int
+# "students" : list int

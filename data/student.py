@@ -6,6 +6,8 @@
 
 # STUDENT DATA
 # ------------
+# "id"         : int
+# "name"       : str
 # "year"       : int
 # "major"      : list str
 # "corr"       : list str
@@ -14,3 +16,10 @@
 # "rankings"   : list { "course" : str, "pts" : int }
 # "rules"      : list rule
 # "prereqs"    : list str
+
+# STUDENT OUTPUT
+# --------------
+# "id"      : int
+# "name"    : str
+# "courses" : list str
+# "credits" : int
