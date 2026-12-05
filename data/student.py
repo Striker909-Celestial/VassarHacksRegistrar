@@ -13,7 +13,7 @@
 # "corr"       : list str
 # "credits"    : int
 # "spec_perms" : list str
-# "rankings"   : list { "course" : str, "pts" : int }
+# "rankings"   : dict str int
 # "rules"      : list rule
 # "prereqs"    : list str
 
