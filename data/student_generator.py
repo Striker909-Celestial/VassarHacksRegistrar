@@ -1,20 +1,20 @@
 import json, random, names_generator
 
-HOW_MANY_STUDENTS = 10
+HOW_MANY_STUDENTS = 2500
 
 courses = []
 with open("courses.json", "r") as course_file:
     courses = json.load(course_file)
 
-students = []
+students = {}
 for student_num in range(HOW_MANY_STUDENTS):
     majors = set()
     correlates = set()
-    for i in range(random.choice([1, 1, 2])):
+    for i in range(random.choice([0, 0, 1, 1, 1, 1, 1, 2])):
         random_course = random.choice(list(courses.values()))
         random_dept = random.choice(random_course["dept"])
         majors.add(random_dept)
-    for i in range(random.choice([0, 1, 1, 2])):
+    for i in range(random.choice([0, 0, 1, 1, 2])):
         random_course = random.choice(list(courses.values()))
         random_dept = random.choice(random_course["dept"])
         if random_dept not in majors: correlates.add(random_dept)
@@ -26,13 +26,13 @@ for student_num in range(HOW_MANY_STUDENTS):
             if dept in majors: course_weights[i] *= 150
             if dept in correlates: course_weights[i] *= 100
     
-    goal_creds = random.randint(7, 10) * 0.5
+    goal_creds = random.triangular(7, 10) // 2
     rankings = {}
     spec_perms = []
     creds = 0.0
     year = random.randint(1, 4)
-    points = 12 if year < 3 else 15
-    while creds <= goal_creds * 1.5:
+    points = 16 if year < 3 else 20
+    while creds <= goal_creds * 2:
         id = random.choices(list(course_weights.keys()), weights=list(course_weights.values()))[0]
         if id in list(rankings.keys()): continue
         
@@ -43,7 +43,7 @@ for student_num in range(HOW_MANY_STUDENTS):
         if (random.random() < 0.15 and points >= 2): 
             spec_perms.append(id)
             points_used = 2
-        else: points_used = min(points, round(random.triangular(0, points, 5)))
+        else: points_used = min(points, round(random.triangular(1, points, 5)))
         points -= points_used
         rankings[id] = points_used
 
@@ -69,7 +69,7 @@ for student_num in range(HOW_MANY_STUDENTS):
         "rankings": rankings,
         "rules": rules,
     }
-    students.append(student)
+    students[str(998000000 + student_num)] = (student)
 
-with open("students.json", "a") as student_file:
+with open("student_data/students.json", "a") as student_file:
   student_file.write(json.dumps(students, indent=4))

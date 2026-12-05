@@ -2,7 +2,7 @@ def score_student_schedule (student : dict):
 	return student["points"] / student["max_points"]
 
 def score_all_schedules (students : dict):
-	return {id : score_student_schedule(student) for id, student in students}
+	return {id : score_student_schedule(students[id]) for id in students}
 
 def sort_ids_by_score (scores : dict):
 	return [id for _, id in sorted(zip(scores.values(), scores.keys()))]

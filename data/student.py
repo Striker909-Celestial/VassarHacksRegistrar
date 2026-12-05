@@ -34,15 +34,23 @@
 # "points"     : int
 
 import json
+from os import listdir
+from os.path import isfile, join
 
-def fetch_student_data (path : str):
-	with open(path) as f:
-		return json.load(f)
+def fetch_student_data (folder : str):
+	paths = [f for f in listdir(folder) if isfile(join(folder, f))]
+	data = {}
+	for path in paths:
+		with open(folder + "/" + path) as f:
+			data |= json.load(f)
+	return data
+
 
 def process_student_data (student_data : dict, courses : dict, major_bonus = 2, corr_bonus = 1):
 	students = {}
-	for student in student_data:
-		students[student["id"]] = student
+	for id in student_data:
+		student = student_data[id]
+		students[id] = student
 		rankings = {}
 		max_points = 0
 		for course in student["rankings"]:
@@ -53,9 +61,11 @@ def process_student_data (student_data : dict, courses : dict, major_bonus = 2, 
 				ranking += corr_bonus
 			rankings[course] = ranking
 			max_points += ranking
-		students[student["id"]].put("rankings", rankings)
-		students[student["id"]].put("max_points", max_points)
-		students[student["id"]].put("points", 0)
+		students[id]["rankings"] = rankings
+		students[id]["max_points"] = max_points
+		students[id]["points"] = 0
+		students[id]["courses"] = []
+		students[id]["times"] = []
 	return students
 
 def save_student_data (students : dict, path : str):

@@ -33,9 +33,9 @@ def fetch_course_data (path : str):
 
 def process_course_data (course_data : dict):
 	courses = {}
-	for course in course_data:
+	for course in course_data.values():
 		courses[course["id"]] = course
-		courses[course["id"]].put("students", [[] for i in range(len(course["sections"]))])
+		courses[course["id"]]["students"] = [[] for i in range(len(course["sections"]))]
 	return courses
 
 def save_course_data (courses : dict, path : str):
