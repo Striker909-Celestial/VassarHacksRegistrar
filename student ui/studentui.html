@@ -4,118 +4,214 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Preregistration</title>
+    <style>
+        body {
+            background-image: linear-gradient(to right, bisque, rgb(187, 239, 246));
+        }
+        * {
+            font-weight: 400;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        input, select, button {
+            background-color: ivory;
+            border: 2px black solid;
+        }
+    </style>
     <script type="module">
-        import courses from "../data/courses.json" with { type: "json" };;
+        import courses from "../data/courses.json" with { type: "json" };
 
-        console.log(courses);
+        const depts = [];
+        const courseSelect = document.getElementById("courseSelect"); 
+        for (let courseID in courses) {
+            let dept = courses[courseID].dept[0];
+            if (depts.indexOf(dept) == -1)
+                depts.push(dept);
 
-        json = {
-                "id": 999000000,
-                "name": "Student",
-                "year": 0,
-                "major": [],
-                "corr": [],
-                "credits": 4.0,
-                "spec_perms": [],
-                "rankings": {},
-                "rules": []
-            };
+            let newOption = document.createElement("option");
+            newOption.value = courseID;
+            newOption.innerText = courses[courseID].title;
+            courseSelect.appendChild(newOption)
+        }
+        depts.sort();
+        for (let div of document.getElementsByClassName("optionsMajor")) {
+            for (let dept of depts) {
+                let newOption = document.createElement("option");
+                newOption.value = dept;
+                newOption.innerText = dept;
+                div.appendChild(newOption)
+            }
+        }
 
-        function submit() {
-            json.name = document.getElementById("name").value;
-            json.id = document.getElementById("studentID").value;
-            json.year = document.getElementById("year").value;
-            if (document.getElementById("major1").value)
-                json.major.push(document.getElementById("major1").value)
-            if (document.getElementById("major2").value)
-                json.major.push(document.getElementById("major2").value)
-            if (document.getElementById("corr1").value)
-                json.corr.push(document.getElementById("corr1").value)
-            if (document.getElementById("corr2").value)
-                json.corr.push(document.getElementById("corr12").value)
-            json.credits = document.getElementById("credits");
+        let student = {
+            "id": 999000000,
+            "name": "Student",
+            "year": 0,
+            "major": [],
+            "corr": [],
+            "credits": 4.0,
+            "spec_perms": [],
+            "rankings": {},
+            "rules": []
+        };
 
-
+        let submit = function() {
+            update();
             //epic code from internet to download a json
-            const blob = new Blob([JSON.stringify([json], null, 2)], {
+            const blob = new Blob([JSON.stringify([student], null, 2)], {
                 type: 'application/json',
             });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = json.name + ".json";
+            a.download = student.name + "_ranking.json";
             a.click();
             URL.revokeObjectURL(url);
         }
+        document.getElementById("submit").addEventListener("click", submit);
+
+        let pointsRemaining = 12;
+        
+        function update() {
+            student.name = document.getElementById("name").value;
+            student.id = parseInt(document.getElementById("studentID").value);
+            student.year = parseInt(document.getElementById("year").value);
+            student.major = [];
+            student.corr = [];
+            student.credits = parseFloat(document.getElementById("credits").value);
+            if (document.getElementById("major1").value)
+                student.major.push(document.getElementById("major1").value)
+            if (document.getElementById("major2").value)
+                student.major.push(document.getElementById("major2").value)
+            if (document.getElementById("corr1").value)
+                student.corr.push(document.getElementById("corr1").value)
+            if (document.getElementById("corr2").value)
+                student.corr.push(document.getElementById("corr2").value)
+
+            document.getElementById("pointsRemaining").innerText = `Points Remaining: ${pointsRemaining}`;
+        }
+        update();
+        for (let i of document.querySelectorAll("input")) {
+            i.addEventListener("change", update);
+        }
+        for (let i of document.querySelectorAll("select")) {
+            i.addEventListener("change", update);
+        }
+
+        document.getElementById("addCourse").addEventListener("click", () => {
+            let pointsRequest = document.getElementById("coursePoints").value;
+            if (pointsRequest > pointsRemaining) {
+                alert("You are out of points!");
+                return;
+            }
+            pointsRemaining -= pointsRequest;
+            let courseID = document.getElementById("courseSelect").value;
+            student.rankings[courseID] = pointsRequest;
+
+            let newLi = document.createElement("li");
+            newLi.innerText = `Added ${courses[courseID].title} for ${pointsRequest} points.`;
+            document.getElementById("courseDisplay").appendChild(newLi);
+            update();
+        });
+        document.getElementById("addCourseSpec").addEventListener("click", () => {
+            let pointsRequest = 2;
+            if (pointsRequest > pointsRemaining) {
+                pointsRequest = pointsRemaining;
+            }
+            pointsRemaining -= pointsRequest;
+            let courseID = document.getElementById("courseSelect").value;
+
+            let newLi = document.createElement("li");
+            newLi.innerText = `Added ${courses[courseID].title}  with special permissions for ${pointsRequest} points.`;
+            document.getElementById("courseDisplay").appendChild(newLi);
+            update();
+        });
     </script>
 </head>
 <body>
-    <label for="studentID">
-        <input type="text" id="studentID">
-        Student ID (999 number)
-    </label>
-    <br><br>
+    <div style="display: inline-block">
+        <label for="studentID">
+            <input type="text" id="studentID">
+            Student ID (999 number)
+        </label>
+        <br><br>
 
-    <label for="name">
-        <input type="text" id="name">
-        Name
-    </label>
-    <br><br>
+        <label for="name">
+            <input type="text" id="name">
+            Name
+        </label>
+        <br><br>
 
-    <label for="year">
-        <select name="year" id="year">
+        <label for="year">
+            <select name="year" id="year">
+                <option value="1">First Year</option>
+                <option value="2">Sophomore</option>
+                <option value="3">Junior</option>
+                <option value="4">Senior</option>
+            </select>
+            Class Year
+        </label>
+        <br><br>
+        
+        <label for="major1">
+            <select name="major1" id="major1" class="optionsMajor">
+                <option value=""></option>
+                <div ></div>
+            </select>
+            Major 1
+        </label>
+        <br><br>
+
+        <label for="major2">
+            <select name="major2" id="major2" class="optionsMajor">
+                <option value=""></option>
+            </select>
+            Major 2
+        </label>
+        <br><br>
+
+        <label for="corr1">
+            <select name="corr1" id="corr1" class="optionsMajor">
+                <option value=""></option>
+            </select>
+            Correlate 1
+        </label>
+        <br><br>
+
+        <label for="corr2">
+            <select name="corr2" id="corr2" class="optionsMajor">
+                <option value=""></option>
+            </select>
+            Correlate 2
+        </label>
+        <br><br>
+
+        <label for="credits">
+            <input type="number" id="credits" min="3.5" max="6.0" step="0.5" value="4">
+            Credits Requested
+        </label>
+    </div>
+
+    <div style="float: right;">
+        <p id="pointsRemaining"></p>
+        <select name="courseSelect" id="courseSelect">
             <option value=""></option>
-            <option value="1">First Year</option>
-            <option value="2">Sophomore</option>
-            <option value="3">Junior</option>
-            <option value="4">Senior</option>
         </select>
-        Class Year
-    </label>
-    <br><br>
-    
-    <label for="major1">
-        <select name="major1" id="major1">
-            <option value=""></option>
-            <div class="optionsMajor"></div>
-        </select>
-        Major 1
-    </label>
-    <br><br>
+        <br><br>
 
-    <label for="major2">
-        <select name="major2" id="major2">
-            <option value=""></option>
-            <div class="optionsMajor"></div>
-        </select>
-        Major 2
-    </label>
-    <br><br>
+        <label for="coursePoints">
+            <input type="number" id="coursePoints" min="0" max="12" value="3">
+            Points
+        </label>
+        <br><br>
 
-    <label for="corr1">
-        <select name="corr1" id="corr1">
-            <option value=""></option>
-            <div class="optionsMajor"></div>
-        </select>
-        Correlate 1
-    </label>
-    <br><br>
+        <button id="addCourse">Add Course</button>
+        <button id="addCourseSpec" style="margin-right: 200px;">Add Course With Special Permissions</button>
+        <br><br>
+        <p>Courses Requested</p>
+        <ul id="courseDisplay"></ul>
+        <br>
 
-    <label for="corr2">
-        <select name="corr2" id="corr2">
-            <option value=""></option>
-            <div class="optionsMajor"></div>
-        </select>
-        Correlate 2
-    </label>
-    <br><br>
-
-    <label for="credits">
-        <input type="number" id="credits" min="3.5" max="6.0" step="0.5" value="4">
-        Credits Requested
-    </label>
-    <br><br>
-
-    <button onclick="submit();">Submit</button>
+        <button id="submit">Submit</button>
+    </div>
 </body>
 </html>
