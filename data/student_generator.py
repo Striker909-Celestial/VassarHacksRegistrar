@@ -5,8 +5,9 @@ HOW_MANY_STUDENTS = 10
 courses = []
 with open("courses.json", "r") as course_file:
     courses = json.load(course_file)
+
 students = []
-for i in range(HOW_MANY_STUDENTS):
+for student_num in range(HOW_MANY_STUDENTS):
     majors = set()
     correlates = set()
     for i in range(random.choice([1, 1, 2])):
@@ -31,31 +32,39 @@ for i in range(HOW_MANY_STUDENTS):
     creds = 0.0
     year = random.randint(1, 4)
     points = 12 if year < 3 else 15
-    while creds < goal_creds:
-        id = random.choices(list(courses.keys()), weights=course_weights)[0]
-        if (random.random() < 0.1): spec_perms.append(id)
-        points_used = min(points, round(random.triangular(0, points, 3)))
+    while creds <= goal_creds * 1.5:
+        id = random.choices(list(course_weights.keys()), weights=list(course_weights.values()))[0]
+        if id in list(rankings.keys()): continue
+        
+        current_creds = float(courses[id]["credits"])
+        creds += current_creds
+
+        points_used = 0
+        if (random.random() < 0.15 and points >= 2): 
+            spec_perms.append(id)
+            points_used = 2
+        else: points_used = min(points, round(random.triangular(0, points, 5)))
         points -= points_used
-        rankings["id"] = points_used
-        creds -= float(courses["id"]["credits"])
+        rankings[id] = points_used
 
     rules = []
-    for i in range(round(random.triangular(0, 4, 1))):
+    for i in range(round(random.triangular(0, 3, 1))):
         rule = {
             "courses": [],
             "max_num": random.choice([1, 1, 2])
         }
-        for j in range(random.randint(1, 4)):
-            rule["courses"].append(random.choice(rankings.keys()))
-        rules.append(rule)
+        for j in range(random.randint(1, 5)):
+            random_course = random.choice(list(rankings.keys()))
+            if random_course not in rule["courses"]: rule["courses"].append(random_course)
+        if len(rule["courses"]) > rule["max_num"]: rules.append(rule)
 
     student = {
-        "id": 998000000 + i,
-        "name": "Student #" + i,
+        "id": 998000000 + student_num,
+        "name": "Student #" + str(student_num),
         "year": year,
         "major": list(majors),
         "corr": list(correlates),
-        "credits": creds,
+        "credits": goal_creds,
         "spec_perms": spec_perms,
         "rankings": rankings,
         "rules": rules,
