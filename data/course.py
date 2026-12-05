@@ -1,8 +1,8 @@
 # CLASS TIME
 # ----------
 # "day"   : str
-# "start" : { "hour" : int, "min" : int }
-# "end"   : { "hour" : int, "min" : int }
+# "start" : int
+# "end"   : int
 
 # COURSE DATA
 # ------------
@@ -11,6 +11,7 @@
 # "instructor" : str
 # "dept"       : list str
 # "prereqs"    : list str
+# "credits"    : int
 # "cap"        : int
 # "sections"   : list list class_time
 
