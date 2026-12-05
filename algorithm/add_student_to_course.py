@@ -23,16 +23,15 @@ def find_compatible_sections (sections : list, student_times : list):
 
 def add_student_to_course (course : dict, student : dict):
 	credits = course["credits"]
+	student["rankings"].pop(course["id"])
 	if student["credits"] < credits:
 		return False
 	compatible_sections = find_compatible_sections(course["sections"], student["times"])
 	if len(compatible_sections) == 0:
 		return False
 	section = random.choice(compatible_sections)
-	course["size"] += 1
 	course["students"][section].append(student["id"])
 	student["credits"] -= credits
-	student["rankings"].pop(course["id"])
 	student["courses"].append(course["id"])
 	student["times"].extend(course["sections"][section])
 	return True

@@ -23,6 +23,5 @@
 # "dept"       : list str
 # "prereqs"    : list str
 # "cap"        : int
-# "size"       : int
 # "sections"   : list list class_time
 # "students"   : list list int
