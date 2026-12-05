@@ -1,16 +1,27 @@
 # CLASS TIME
 # ----------
 # "day"   : str
-# "start" : { "hour" : int, "min" : int }
-# "end"   : { "hour" : int, "min" : int }
+# "start" : int
+# "end"   : int
 
 # COURSE DATA
 # ------------
-# "id" : str
-# "title" : str
+# "id"         : str
+# "title"      : str
 # "instructor" : str
-# "dept" : list str
-# "major_reqs" : list str
-# "cap" : int
-# "sections" : list list class_time
-# "prereqs" : list str
+# "dept"       : list str
+# "prereqs"    : list str
+# "credits"    : int
+# "cap"        : int
+# "sections"   : list list class_time
+
+# COURSE OUTPUT
+# -------------
+# "id"         : str
+# "title"      : str
+# "instructor" : str
+# "dept"       : list str
+# "prereqs"    : list str
+# "cap"        : int
+# "sections"   : list list class_time
+# "students"   : list list int
