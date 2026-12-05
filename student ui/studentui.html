@@ -57,7 +57,9 @@
         let submit = function() {
             update();
             //epic code from internet to download a json
-            const blob = new Blob([JSON.stringify([student], null, 2)], {
+            const obj = {};
+            obj[student.id] = student;
+            const blob = new Blob([JSON.stringify(obj, null, 2)], {
                 type: 'application/json',
             });
             const url = URL.createObjectURL(blob);
