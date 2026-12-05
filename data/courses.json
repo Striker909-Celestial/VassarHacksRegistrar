@@ -1,5 +1,6 @@
 {
     "10000": {
+        "id": 10000,
         "title": "Intro to Africana Studies",
         "instructor": "Mhiri, Mootacem",
         "dept": [
@@ -23,6 +24,7 @@
         "credits": 1.0
     },
     "10001": {
+        "id": 10001,
         "title": "Elementary Arabic",
         "instructor": "Mhiri, Mootacem",
         "dept": [
@@ -78,6 +80,7 @@
         "credits": 1.0
     },
     "10002": {
+        "id": 10002,
         "title": "",
         "instructor": "Al-Haddad, Tagreed",
         "dept": [
@@ -111,6 +114,7 @@
         "credits": 1.0
     },
     "10006": {
+        "id": 10006,
         "title": "Movement Ideas/Africana Stud",
         "instructor": "Syedullah, Jasmine",
         "dept": [
@@ -134,6 +138,7 @@
         "credits": 1.0
     },
     "10007": {
+        "id": 10007,
         "title": "Black Music",
         "instructor": "Jordon-Conlin, Tamyka",
         "dept": [
@@ -158,6 +163,7 @@
         "credits": 1.0
     },
     "10009": {
+        "id": 10009,
         "title": "Intermediate Arabic",
         "instructor": "Al-Haddad, Tagreed",
         "dept": [
@@ -191,6 +197,7 @@
         "credits": 1.0
     },
     "13403": {
+        "id": 13403,
         "title": "Stuart Hall and Paul Gilroy",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -217,6 +224,7 @@
         "credits": 0.5
     },
     "10014": {
+        "id": 10014,
         "title": "Captiv Gend/Methds of Survival",
         "instructor": "Syedullah, Jasmine",
         "dept": [
@@ -241,6 +249,7 @@
         "credits": 1.0
     },
     "13321": {
+        "id": 13321,
         "title": "Surrealism African Diaspora",
         "instructor": "Reyes Salas, Michael",
         "dept": [
@@ -265,6 +274,7 @@
         "credits": 1.0
     },
     "10017": {
+        "id": 10017,
         "title": "African American Literature",
         "instructor": "Simpson, Tyrone",
         "dept": [
@@ -289,6 +299,7 @@
         "credits": 1.0
     },
     "10018": {
+        "id": 10018,
         "title": "Black Intellectual History",
         "instructor": "Harriford, Diane",
         "dept": [
@@ -313,6 +324,7 @@
         "credits": 1.0
     },
     "13316": {
+        "id": 13316,
         "title": "African American History since",
         "instructor": "Fields, Whitney",
         "dept": [
@@ -337,6 +349,7 @@
         "credits": 1.0
     },
     "10032": {
+        "id": 10032,
         "title": "Health Inequalities",
         "instructor": "Tan, Catherine",
         "dept": [
@@ -362,6 +375,7 @@
         "credits": 1.0
     },
     "10033": {
+        "id": 10033,
         "title": "Race/Repres/Resist US Schools",
         "instructor": "Williams Brown, Kimberly",
         "dept": [
@@ -387,6 +401,7 @@
         "credits": 1.0
     },
     "10035": {
+        "id": 10035,
         "title": "Genre & the Postcolonial City",
         "instructor": "Opondo, Samson",
         "dept": [
@@ -412,6 +427,7 @@
         "credits": 1.0
     },
     "10040": {
+        "id": 10040,
         "title": "How to Write a Black Memoir",
         "instructor": "Simpson, Tyrone",
         "dept": [
@@ -432,6 +448,7 @@
         "credits": 1.0
     },
     "13405": {
+        "id": 13405,
         "title": "Black Classicisms/Human(ities)",
         "instructor": "Morrison, Rachel",
         "dept": [
@@ -457,6 +474,7 @@
         "credits": 1.0
     },
     "12699": {
+        "id": 12699,
         "title": "Afro-Caribbean Voices(in Engl)",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -482,6 +500,7 @@
         "credits": 0.5
     },
     "13322": {
+        "id": 13322,
         "title": "Culture in Mid East & N Afr",
         "instructor": "Al-Haddad, Tagreed",
         "dept": [
@@ -505,6 +524,7 @@
         "credits": 1.0
     },
     "13411": {
+        "id": 13411,
         "title": "Youth Culture/Politics in Afri",
         "instructor": "Rashid, Ismail",
         "dept": [
@@ -524,6 +544,7 @@
         "credits": 1.0
     },
     "10054": {
+        "id": 10054,
         "title": "Visualizing Abolition",
         "instructor": "Reyes Salas, Michael",
         "dept": [
@@ -543,6 +564,7 @@
         "credits": 1.0
     },
     "10060": {
+        "id": 10060,
         "title": "Art and Activism in the U.S.",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -564,6 +586,7 @@
         "credits": 1.0
     },
     "13467": {
+        "id": 13467,
         "title": "CaribeanVoics",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -583,6 +606,7 @@
         "credits": 1.0
     },
     "13276": {
+        "id": 13276,
         "title": "The American Secular",
         "instructor": "Kahn, Jonathon",
         "dept": [
@@ -607,6 +631,7 @@
         "credits": 1.0
     },
     "13277": {
+        "id": 13277,
         "title": "Intro to Asian American",
         "instructor": "Chin, Amy",
         "dept": [
@@ -631,6 +656,7 @@
         "credits": 1.0
     },
     "13278": {
+        "id": 13278,
         "title": "Art and Storytelling",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -655,6 +681,7 @@
         "credits": 1.0
     },
     "13408": {
+        "id": 13408,
         "title": "Intro Native Amer History",
         "instructor": "Smyth, Noel",
         "dept": [
@@ -679,6 +706,7 @@
         "credits": 1.0
     },
     "13279": {
+        "id": 13279,
         "title": "These Amer Lives:New Journalsm",
         "instructor": "Kumar, Amitava",
         "dept": [
@@ -703,6 +731,7 @@
         "credits": 1.0
     },
     "13280": {
+        "id": 13280,
         "title": "Global Indigenous Film",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -723,6 +752,7 @@
         "credits": 0.5
     },
     "13282": {
+        "id": 13282,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -749,6 +779,7 @@
         "credits": 0.5
     },
     "13363": {
+        "id": 13363,
         "title": "?Latinidad=Debt+Hustle?",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -774,6 +805,7 @@
         "credits": 1.0
     },
     "13323": {
+        "id": 13323,
         "title": "Asian American Women's Oral Hi",
         "instructor": "Chin, Amy",
         "dept": [
@@ -798,6 +830,7 @@
         "credits": 1.0
     },
     "13301": {
+        "id": 13301,
         "title": "Museum Ethics",
         "instructor": "Beisaw, April",
         "dept": [
@@ -822,6 +855,7 @@
         "credits": 1.0
     },
     "13412": {
+        "id": 13412,
         "title": "Italy and Its Migrations",
         "instructor": "Anatrone, Sole",
         "dept": [
@@ -848,6 +882,7 @@
         "credits": 1.0
     },
     "13283": {
+        "id": 13283,
         "title": "Memory and Justice",
         "instructor": "Martinez, Candy",
         "dept": [
@@ -872,6 +907,7 @@
         "credits": 1.0
     },
     "13284": {
+        "id": 13284,
         "title": "Current/Emerg Issues Pub Hlth",
         "instructor": "VanHorne, Christie",
         "dept": [
@@ -896,6 +932,7 @@
         "credits": 1.0
     },
     "13285": {
+        "id": 13285,
         "title": "Indigenous Legal Traditions",
         "instructor": "Gansworth, Leora",
         "dept": [
@@ -920,6 +957,7 @@
         "credits": 1.0
     },
     "13286": {
+        "id": 13286,
         "title": "",
         "instructor": "Simpson, Tyrone",
         "dept": [
@@ -940,6 +978,7 @@
         "credits": 1.0
     },
     "13324": {
+        "id": 13324,
         "title": "",
         "instructor": "Morrison, Rachel",
         "dept": [
@@ -965,6 +1004,7 @@
         "credits": 1.0
     },
     "13326": {
+        "id": 13326,
         "title": "Art and an Archive",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -984,6 +1024,7 @@
         "credits": 0.5
     },
     "13327": {
+        "id": 13327,
         "title": "All Our Relations",
         "instructor": "Gansworth, Leora",
         "dept": [
@@ -1003,6 +1044,7 @@
         "credits": 0.5
     },
     "13433": {
+        "id": 13433,
         "title": "Topics in Anishinabe Studies",
         "instructor": "Gansworth, Leora",
         "dept": [
@@ -1021,6 +1063,7 @@
         "credits": 1.0
     },
     "13292": {
+        "id": 13292,
         "title": "",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -1042,6 +1085,7 @@
         "credits": 1.0
     },
     "13325": {
+        "id": 13325,
         "title": "White Nationalism/GreeceRome",
         "instructor": "Dozier, Curtis",
         "dept": [
@@ -1067,6 +1111,7 @@
         "credits": 1.0
     },
     "10119": {
+        "id": 10119,
         "title": "The Human Animal",
         "instructor": "Cofran, Zachary",
         "dept": [
@@ -1090,6 +1135,7 @@
         "credits": 1.0
     },
     "10122": {
+        "id": 10122,
         "title": "Cultural Anthropology",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -1125,6 +1171,7 @@
         "credits": 1.0
     },
     "10123": {
+        "id": 10123,
         "title": "",
         "instructor": "Lowe Swift, Candice",
         "dept": [
@@ -1148,6 +1195,7 @@
         "credits": 1.0
     },
     "10124": {
+        "id": 10124,
         "title": "Linguistics and Anthropology",
         "instructor": "Tavarez, David",
         "dept": [
@@ -1171,6 +1219,7 @@
         "credits": 1.0
     },
     "10126": {
+        "id": 10126,
         "title": "Water and Culture",
         "instructor": "Kaplan, Martha",
         "dept": [
@@ -1194,6 +1243,7 @@
         "credits": 1.0
     },
     "10128": {
+        "id": 10128,
         "title": "Anthropological Theory",
         "instructor": "Sajadian, China",
         "dept": [
@@ -1217,6 +1267,7 @@
         "credits": 1.0
     },
     "13330": {
+        "id": 13330,
         "title": "Scholarly Development",
         "instructor": "Kaplan, Martha",
         "dept": [
@@ -1240,6 +1291,7 @@
         "credits": 0.5
     },
     "10133": {
+        "id": 10133,
         "title": "",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -1260,6 +1312,7 @@
         "credits": 0.5
     },
     "10137": {
+        "id": 10137,
         "title": "",
         "instructor": "Beisaw, April",
         "dept": [
@@ -1284,6 +1337,7 @@
         "credits": 1.0
     },
     "13328": {
+        "id": 13328,
         "title": "Archaeological Research",
         "instructor": "Beisaw, April",
         "dept": [
@@ -1308,6 +1362,7 @@
         "credits": 1.0
     },
     "10142": {
+        "id": 10142,
         "title": "Hindutva Fascism",
         "instructor": "Ghosh, Kaushik",
         "dept": [
@@ -1332,6 +1387,7 @@
         "credits": 1.0
     },
     "10146": {
+        "id": 10146,
         "title": "Ethnographer's Craft",
         "instructor": "Ghosh, Kaushik",
         "dept": [
@@ -1356,6 +1412,7 @@
         "credits": 1.0
     },
     "10147": {
+        "id": 10147,
         "title": "Lang,Cultre&Socity",
         "instructor": "Dinkel, Rebecca",
         "dept": [
@@ -1379,6 +1436,7 @@
         "credits": 1.0
     },
     "13420": {
+        "id": 13420,
         "title": "Contemporary Arab Studies",
         "instructor": "Wesselhoeft, Kirsten",
         "dept": [
@@ -1404,6 +1462,7 @@
         "credits": 1.0
     },
     "10167": {
+        "id": 10167,
         "title": "Human brain",
         "instructor": "Cofran, Zachary",
         "dept": [
@@ -1422,6 +1481,7 @@
         "credits": 1.0
     },
     "13329": {
+        "id": 13329,
         "title": "Ritual Language",
         "instructor": "Tavarez, David",
         "dept": [
@@ -1441,6 +1501,7 @@
         "credits": 1.0
     },
     "13466": {
+        "id": 13466,
         "title": "Caribbean Voices",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -1460,6 +1521,7 @@
         "credits": 1.0
     },
     "13434": {
+        "id": 13434,
         "title": "Unaccomplished Learning",
         "instructor": "Lowe Swift, Candice",
         "dept": [
@@ -1478,6 +1540,7 @@
         "credits": 0.5
     },
     "13387": {
+        "id": 13387,
         "title": "Drawing I",
         "instructor": "Anderson, Lauren",
         "dept": [
@@ -1525,6 +1588,7 @@
         "credits": 1.0
     },
     "13388": {
+        "id": 13388,
         "title": "",
         "instructor": "Rajendran, Padma",
         "dept": [
@@ -1548,6 +1612,7 @@
         "credits": 1.0
     },
     "13389": {
+        "id": 13389,
         "title": "",
         "instructor": "Rajendran, Padma",
         "dept": [
@@ -1571,6 +1636,7 @@
         "credits": 1.0
     },
     "10185": {
+        "id": 10185,
         "title": "Intro to Hist of Art/Architect",
         "instructor": "Frasco, Elizabeth",
         "dept": [
@@ -1736,6 +1802,7 @@
         "credits": 1.0
     },
     "10186": {
+        "id": 10186,
         "title": "",
         "instructor": "Elet, Yvonne",
         "dept": [
@@ -1769,6 +1836,7 @@
         "credits": 1.0
     },
     "10187": {
+        "id": 10187,
         "title": "",
         "instructor": "Nesbit, Molly",
         "dept": [
@@ -1802,6 +1870,7 @@
         "credits": 1.0
     },
     "10188": {
+        "id": 10188,
         "title": "",
         "instructor": "Rowen, Jonah",
         "dept": [
@@ -1835,6 +1904,7 @@
         "credits": 1.0
     },
     "10189": {
+        "id": 10189,
         "title": "",
         "instructor": "Wise, Rachel",
         "dept": [
@@ -1868,6 +1938,7 @@
         "credits": 1.0
     },
     "10190": {
+        "id": 10190,
         "title": "",
         "instructor": "Wise, Rachel",
         "dept": [
@@ -1901,6 +1972,7 @@
         "credits": 1.0
     },
     "10191": {
+        "id": 10191,
         "title": "",
         "instructor": "Frasco, Elizabeth",
         "dept": [
@@ -1934,6 +2006,7 @@
         "credits": 1.0
     },
     "10197": {
+        "id": 10197,
         "title": "Foundations: Approaches to Mak",
         "instructor": "Anderson, Lauren",
         "dept": [
@@ -1969,6 +2042,7 @@
         "credits": 1.0
     },
     "13390": {
+        "id": 13390,
         "title": "",
         "instructor": "Ruggeri, Gina",
         "dept": [
@@ -1992,6 +2066,7 @@
         "credits": 1.0
     },
     "10200": {
+        "id": 10200,
         "title": "",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -2016,6 +2091,7 @@
         "credits": 1.0
     },
     "10201": {
+        "id": 10201,
         "title": "Painting I",
         "instructor": "Ruggeri, Gina",
         "dept": [
@@ -2039,6 +2115,7 @@
         "credits": 1.0
     },
     "10203": {
+        "id": 10203,
         "title": "Sculpture I",
         "instructor": "Hall, Gordon",
         "dept": [
@@ -2062,6 +2139,7 @@
         "credits": 1.0
     },
     "10205": {
+        "id": 10205,
         "title": "Drawing II",
         "instructor": "Newman, Laura",
         "dept": [
@@ -2085,6 +2163,7 @@
         "credits": 1.0
     },
     "10206": {
+        "id": 10206,
         "title": "Printmaking: Intaglio",
         "instructor": "Tenaglia, Christina",
         "dept": [
@@ -2108,6 +2187,7 @@
         "credits": 1.0
     },
     "10208": {
+        "id": 10208,
         "title": "Contemporary Analog Photo",
         "instructor": "Gunnels, Abigail",
         "dept": [
@@ -2126,6 +2206,7 @@
         "credits": 1.0
     },
     "10215": {
+        "id": 10215,
         "title": "Video/Expanded Media I",
         "instructor": "Hulsey, John",
         "dept": [
@@ -2150,6 +2231,7 @@
         "credits": 1.0
     },
     "10217": {
+        "id": 10217,
         "title": "Age Rubens/Rembrandt/Vermeer",
         "instructor": "Wise, Rachel",
         "dept": [
@@ -2173,6 +2255,7 @@
         "credits": 1.0
     },
     "10218": {
+        "id": 10218,
         "title": "Leonardo,Raphael,Michelangelo",
         "instructor": "Elet, Yvonne",
         "dept": [
@@ -2197,6 +2280,7 @@
         "credits": 1.0
     },
     "10228": {
+        "id": 10228,
         "title": "After 1968",
         "instructor": "Nesbit, Molly",
         "dept": [
@@ -2225,6 +2309,7 @@
         "credits": 1.0
     },
     "10229": {
+        "id": 10229,
         "title": "Architecture, Land and Labor",
         "instructor": "Rowen, Jonah",
         "dept": [
@@ -2249,6 +2334,7 @@
         "credits": 1.0
     },
     "13391": {
+        "id": 13391,
         "title": "Architectural Design 1",
         "instructor": "Armborst, Tobias",
         "dept": [
@@ -2273,6 +2359,7 @@
         "credits": 1.0
     },
     "12567": {
+        "id": 12567,
         "title": "Arts of Japan",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -2297,6 +2384,7 @@
         "credits": 1.0
     },
     "13446": {
+        "id": 13446,
         "title": "monoPrint",
         "instructor": "Tenaglia, Christina",
         "dept": [
@@ -2320,6 +2408,7 @@
         "credits": 1.0
     },
     "13456": {
+        "id": 13456,
         "title": "Ancient Cities of the Mediter",
         "instructor": "Benson, Bailey",
         "dept": [
@@ -2345,6 +2434,7 @@
         "credits": 1.0
     },
     "13392": {
+        "id": 13392,
         "title": "",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -2364,6 +2454,7 @@
         "credits": 0.5
     },
     "10245": {
+        "id": 10245,
         "title": "Painting II",
         "instructor": "Newman, Laura",
         "dept": [
@@ -2387,6 +2478,7 @@
         "credits": 1.0
     },
     "10246": {
+        "id": 10246,
         "title": "Sculpture II: Space and Place",
         "instructor": "Hall, Gordon",
         "dept": [
@@ -2411,6 +2503,7 @@
         "credits": 1.0
     },
     "10250": {
+        "id": 10250,
         "title": "Seminar in Ancient Art",
         "instructor": "Benson, Bailey",
         "dept": [
@@ -2430,6 +2523,7 @@
         "credits": 1.0
     },
     "10251": {
+        "id": 10251,
         "title": "Building the Museum",
         "instructor": "Thurber, Timothy",
         "dept": [
@@ -2448,6 +2542,7 @@
         "credits": 1.0
     },
     "10253": {
+        "id": 10253,
         "title": "Video/Expanded Media II",
         "instructor": "Hulsey, John",
         "dept": [
@@ -2472,6 +2567,7 @@
         "credits": 1.0
     },
     "12762": {
+        "id": 12762,
         "title": "",
         "instructor": "Reyes Salas, Michael",
         "dept": [
@@ -2491,6 +2587,7 @@
         "credits": 1.0
     },
     "13393": {
+        "id": 13393,
         "title": "Art of the Silk Roads",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -2510,6 +2607,7 @@
         "credits": 1.0
     },
     "10260": {
+        "id": 10260,
         "title": "",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -2531,6 +2629,7 @@
         "credits": 1.0
     },
     "13394": {
+        "id": 13394,
         "title": "Asian Art in European Museums",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -2549,6 +2648,7 @@
         "credits": 0.5
     },
     "10263": {
+        "id": 10263,
         "title": "Architectural Design III",
         "instructor": "Armborst, Tobias",
         "dept": [
@@ -2573,6 +2673,7 @@
         "credits": 1.0
     },
     "10264": {
+        "id": 10264,
         "title": "The River God Project",
         "instructor": "",
         "dept": [
@@ -2591,6 +2692,7 @@
         "credits": 0.5
     },
     "13395": {
+        "id": 13395,
         "title": "Arch.,Originality,Reproduction",
         "instructor": "Rowen, Jonah",
         "dept": [
@@ -2610,6 +2712,7 @@
         "credits": 1.0
     },
     "10269": {
+        "id": 10269,
         "title": "",
         "instructor": "Chin, Amy",
         "dept": [
@@ -2634,6 +2737,7 @@
         "credits": 1.0
     },
     "10270": {
+        "id": 10270,
         "title": "Elementary Korean",
         "instructor": "Seong, Jihye",
         "dept": [
@@ -2672,6 +2776,7 @@
         "credits": 1.5
     },
     "10271": {
+        "id": 10271,
         "title": "This Buddhist Life",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -2691,6 +2796,7 @@
         "credits": 0.5
     },
     "10272": {
+        "id": 10272,
         "title": "Sage Voices from China's Past",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -2715,6 +2821,7 @@
         "credits": 1.0
     },
     "12570": {
+        "id": 12570,
         "title": "Yoga: A Twisted History",
         "instructor": "Hawley, Nell",
         "dept": [
@@ -2739,6 +2846,7 @@
         "credits": 1.0
     },
     "10277": {
+        "id": 10277,
         "title": "Asia in the World",
         "instructor": "Su, Fubing",
         "dept": [
@@ -2762,6 +2870,7 @@
         "credits": 1.0
     },
     "10278": {
+        "id": 10278,
         "title": "Intermediate Korean",
         "instructor": "Seong, Jihye",
         "dept": [
@@ -2800,6 +2909,7 @@
         "credits": 1.5
     },
     "13331": {
+        "id": 13331,
         "title": "",
         "instructor": "Chin, Amy",
         "dept": [
@@ -2824,6 +2934,7 @@
         "credits": 1.0
     },
     "12572": {
+        "id": 12572,
         "title": "Theorizing Pandemic Media",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -2850,6 +2961,7 @@
         "credits": 0.5
     },
     "10285": {
+        "id": 10285,
         "title": "Environmental China",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -2876,6 +2988,7 @@
         "credits": 1.0
     },
     "12573": {
+        "id": 12573,
         "title": "Hindutva Fascism and Dalit",
         "instructor": "Ghosh, Kaushik",
         "dept": [
@@ -2900,6 +3013,7 @@
         "credits": 1.0
     },
     "13334": {
+        "id": 13334,
         "title": "Global Science and Empire",
         "instructor": "Shih, Ashanti",
         "dept": [
@@ -2925,6 +3039,7 @@
         "credits": 1.0
     },
     "13333": {
+        "id": 13333,
         "title": "Global Feminism",
         "instructor": "Moon, Seungsook",
         "dept": [
@@ -2950,6 +3065,7 @@
         "credits": 1.0
     },
     "10295": {
+        "id": 10295,
         "title": "Genre: Asian Horror",
         "instructor": "Harvey, Sophia",
         "dept": [
@@ -2979,6 +3095,7 @@
         "credits": 1.0
     },
     "10297": {
+        "id": 10297,
         "title": "International/Comparative Ed",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -3004,6 +3121,7 @@
         "credits": 1.0
     },
     "12575": {
+        "id": 12575,
         "title": "",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -3028,6 +3146,7 @@
         "credits": 1.0
     },
     "12576": {
+        "id": 12576,
         "title": "Gender&Genre in Hindu Liter",
         "instructor": "Hawley, Nell",
         "dept": [
@@ -3053,6 +3172,7 @@
         "credits": 1.0
     },
     "10308": {
+        "id": 10308,
         "title": "Politics of Sacred Space",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -3072,6 +3192,7 @@
         "credits": 1.0
     },
     "13460": {
+        "id": 13460,
         "title": "US-China Relations & Beyond",
         "instructor": "Su, Fubing",
         "dept": [
@@ -3091,6 +3212,7 @@
         "credits": 1.0
     },
     "13332": {
+        "id": 13332,
         "title": "",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -3110,6 +3232,7 @@
         "credits": 1.0
     },
     "10310": {
+        "id": 10310,
         "title": "Youth in Japanese Lit",
         "instructor": "Dollase, Hiromi",
         "dept": [
@@ -3129,6 +3252,7 @@
         "credits": 1.0
     },
     "13436": {
+        "id": 13436,
         "title": "",
         "instructor": "Andreeva, Petya",
         "dept": [
@@ -3148,6 +3272,7 @@
         "credits": 0.5
     },
     "13435": {
+        "id": 13435,
         "title": "Food Globalization in Seoul",
         "instructor": "Moon, Seungsook",
         "dept": [
@@ -3166,6 +3291,7 @@
         "credits": 1.0
     },
     "10321": {
+        "id": 10321,
         "title": "Beginning American Sign Lang",
         "instructor": "Mayer, Anna",
         "dept": [
@@ -3194,6 +3320,7 @@
         "credits": 1.0
     },
     "12585": {
+        "id": 12585,
         "title": "Intermediate American Sign Lan",
         "instructor": "Mayer, Anna",
         "dept": [
@@ -3217,6 +3344,7 @@
         "credits": 1.0
     },
     "10323": {
+        "id": 10323,
         "title": "Solar System Astronomy",
         "instructor": "Nisak, Azmain",
         "dept": [
@@ -3240,6 +3368,7 @@
         "credits": 1.0
     },
     "10328": {
+        "id": 10328,
         "title": "Planetary/Space Physics",
         "instructor": "Salyk, Colette",
         "dept": [
@@ -3263,6 +3392,7 @@
         "credits": 1.0
     },
     "10329": {
+        "id": 10329,
         "title": "Observational Astronomy",
         "instructor": "Salyk, Colette",
         "dept": [
@@ -3286,6 +3416,7 @@
         "credits": 1.0
     },
     "10337": {
+        "id": 10337,
         "title": "Astrophysics of the ISM",
         "instructor": "Buie, Edward",
         "dept": [
@@ -3309,6 +3440,7 @@
         "credits": 1.0
     },
     "10338": {
+        "id": 10338,
         "title": "Galaxies & Galactic Structure",
         "instructor": "Buie, Edward",
         "dept": [
@@ -3332,6 +3464,7 @@
         "credits": 1.0
     },
     "12722": {
+        "id": 12722,
         "title": "Biochemistry",
         "instructor": "Affronti, Hayley",
         "dept": [
@@ -3372,6 +3505,7 @@
         "credits": 1.0
     },
     "12723": {
+        "id": 12723,
         "title": "",
         "instructor": "Pollet, Rebecca",
         "dept": [
@@ -3400,6 +3534,7 @@
         "credits": 1.0
     },
     "10344": {
+        "id": 10344,
         "title": "Biochemistry Senior Seminar",
         "instructor": "Pollet, Rebecca",
         "dept": [
@@ -3423,6 +3558,7 @@
         "credits": 1.0
     },
     "10351": {
+        "id": 10351,
         "title": "Energy Flow Biol Sys",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3566,6 +3702,7 @@
         "credits": 1.0
     },
     "10352": {
+        "id": 10352,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3599,6 +3736,7 @@
         "credits": 1.0
     },
     "10353": {
+        "id": 10353,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3632,6 +3770,7 @@
         "credits": 1.0
     },
     "10354": {
+        "id": 10354,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3665,6 +3804,7 @@
         "credits": 1.0
     },
     "10355": {
+        "id": 10355,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3698,6 +3838,7 @@
         "credits": 1.0
     },
     "10356": {
+        "id": 10356,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3731,6 +3872,7 @@
         "credits": 1.0
     },
     "10361": {
+        "id": 10361,
         "title": "Information Flow Biol Sys",
         "instructor": "Hayashi, Jennifer",
         "dept": [
@@ -3852,6 +3994,7 @@
         "credits": 1.0
     },
     "10362": {
+        "id": 10362,
         "title": "",
         "instructor": "Pokrywka, Nancy Jo",
         "dept": [
@@ -3885,6 +4028,7 @@
         "credits": 1.0
     },
     "10363": {
+        "id": 10363,
         "title": "",
         "instructor": "Long, John",
         "dept": [
@@ -3918,6 +4062,7 @@
         "credits": 1.0
     },
     "10364": {
+        "id": 10364,
         "title": "",
         "instructor": "Ronsheim, Margaret",
         "dept": [
@@ -3951,6 +4096,7 @@
         "credits": 1.0
     },
     "12766": {
+        "id": 12766,
         "title": "",
         "instructor": "Lampasona, Timothy",
         "dept": [
@@ -3984,6 +4130,7 @@
         "credits": 1.0
     },
     "13424": {
+        "id": 13424,
         "title": "Smallpox: The Biology and Hist",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -4010,6 +4157,7 @@
         "credits": 1.0
     },
     "10366": {
+        "id": 10366,
         "title": "Plant Physiology/Develop",
         "instructor": "Pater, Dianne",
         "dept": [
@@ -4038,6 +4186,7 @@
         "credits": 1.0
     },
     "10369": {
+        "id": 10369,
         "title": "Human Physiology",
         "instructor": "Susman, Kathleen",
         "dept": [
@@ -4071,6 +4220,7 @@
         "credits": 1.0
     },
     "10373": {
+        "id": 10373,
         "title": "Animal Structure & Diversity",
         "instructor": "Touchon, Justin",
         "dept": [
@@ -4099,6 +4249,7 @@
         "credits": 1.0
     },
     "10377": {
+        "id": 10377,
         "title": "Developmental Biology",
         "instructor": "Delia, Jesse",
         "dept": [
@@ -4127,6 +4278,7 @@
         "credits": 1.0
     },
     "10379": {
+        "id": 10379,
         "title": "Molecular Genetics",
         "instructor": "Kennell, Jennifer",
         "dept": [
@@ -4172,6 +4324,7 @@
         "credits": 1.0
     },
     "10380": {
+        "id": 10380,
         "title": "",
         "instructor": "Kennell, Jennifer",
         "dept": [
@@ -4200,6 +4353,7 @@
         "credits": 1.0
     },
     "10382": {
+        "id": 10382,
         "title": "Genetics and Genomics",
         "instructor": "Schwarz, Jodi",
         "dept": [
@@ -4228,6 +4382,7 @@
         "credits": 1.0
     },
     "10384": {
+        "id": 10384,
         "title": "Epidemiology",
         "instructor": "Cooper, Leroy",
         "dept": [
@@ -4256,6 +4411,7 @@
         "credits": 1.0
     },
     "10397": {
+        "id": 10397,
         "title": "Conversations With Scientists",
         "instructor": "Touchon, Justin",
         "dept": [
@@ -4280,6 +4436,7 @@
         "credits": 0.5
     },
     "10408": {
+        "id": 10408,
         "title": "Conservation & Restoration Eco",
         "instructor": "Ronsheim, Margaret",
         "dept": [
@@ -4304,6 +4461,7 @@
         "credits": 1.0
     },
     "10411": {
+        "id": 10411,
         "title": "Biomechanics",
         "instructor": "Long, John",
         "dept": [
@@ -4327,6 +4485,7 @@
         "credits": 1.0
     },
     "13315": {
+        "id": 13315,
         "title": "Microbes and the Environment",
         "instructor": "Hughey, Myra",
         "dept": [
@@ -4346,6 +4505,7 @@
         "credits": 1.0
     },
     "12715": {
+        "id": 12715,
         "title": "Molecular Virology",
         "instructor": "Hayashi, Jennifer",
         "dept": [
@@ -4369,6 +4529,7 @@
         "credits": 1.0
     },
     "12745": {
+        "id": 12745,
         "title": "Neuroimmunology",
         "instructor": "Jackvony, Stephanie",
         "dept": [
@@ -4392,6 +4553,7 @@
         "credits": 1.0
     },
     "10415": {
+        "id": 10415,
         "title": "Stem Cell Biology",
         "instructor": "Pokrywka, Nancy Jo",
         "dept": [
@@ -4415,6 +4577,7 @@
         "credits": 1.0
     },
     "10418": {
+        "id": 10418,
         "title": "Mentored Cancer Research",
         "instructor": "Affronti, Hayley",
         "dept": [
@@ -4433,6 +4596,7 @@
         "credits": 1.0
     },
     "10419": {
+        "id": 10419,
         "title": "Assisted Reproductive Tech",
         "instructor": "Pokrywka, Nancy Jo",
         "dept": [
@@ -4456,6 +4620,7 @@
         "credits": 1.0
     },
     "10426": {
+        "id": 10426,
         "title": "Chemical Principles",
         "instructor": "Donhauser, Zachary",
         "dept": [
@@ -4515,6 +4680,7 @@
         "credits": 1.0
     },
     "10427": {
+        "id": 10427,
         "title": "",
         "instructor": "Donhauser, Zachary",
         "dept": [
@@ -4538,6 +4704,7 @@
         "credits": 1.0
     },
     "10428": {
+        "id": 10428,
         "title": "",
         "instructor": "Eberhardt, Eric",
         "dept": [
@@ -4561,6 +4728,7 @@
         "credits": 1.0
     },
     "10429": {
+        "id": 10429,
         "title": "",
         "instructor": "Eberhardt, Eric",
         "dept": [
@@ -4584,6 +4752,7 @@
         "credits": 1.0
     },
     "10447": {
+        "id": 10447,
         "title": "Organic Chemistry II/Lab",
         "instructor": "Herrera, Jennifer",
         "dept": [
@@ -4663,6 +4832,7 @@
         "credits": 1.0
     },
     "10448": {
+        "id": 10448,
         "title": "",
         "instructor": "Herrera, Jennifer",
         "dept": [
@@ -4691,6 +4861,7 @@
         "credits": 1.0
     },
     "10449": {
+        "id": 10449,
         "title": "",
         "instructor": "Gomez, Alexander",
         "dept": [
@@ -4719,6 +4890,7 @@
         "credits": 1.0
     },
     "10450": {
+        "id": 10450,
         "title": "",
         "instructor": "Gomez, Alexander",
         "dept": [
@@ -4747,6 +4919,7 @@
         "credits": 1.0
     },
     "13335": {
+        "id": 13335,
         "title": "",
         "instructor": "Howard, Evan",
         "dept": [
@@ -4775,6 +4948,7 @@
         "credits": 1.0
     },
     "12600": {
+        "id": 12600,
         "title": "Chemistry Journal Club",
         "instructor": "Keimowitz, Alison",
         "dept": [
@@ -4793,6 +4967,7 @@
         "credits": 0.5
     },
     "10481": {
+        "id": 10481,
         "title": "Inorg Chem: Molecular Structur",
         "instructor": "Drance, Myles",
         "dept": [
@@ -4816,6 +4991,7 @@
         "credits": 0.5
     },
     "10482": {
+        "id": 10482,
         "title": "Inorg Chem: React & Properties",
         "instructor": "Drance, Myles",
         "dept": [
@@ -4839,6 +5015,7 @@
         "credits": 0.5
     },
     "10484": {
+        "id": 10484,
         "title": "Thermodyn and Chemical Kinetic",
         "instructor": "Donhauser, Zachary",
         "dept": [
@@ -4862,6 +5039,7 @@
         "credits": 1.0
     },
     "10486": {
+        "id": 10486,
         "title": "Instrumental Analysis",
         "instructor": "Keimowitz, Alison",
         "dept": [
@@ -4885,6 +5063,7 @@
         "credits": 1.0
     },
     "10489": {
+        "id": 10489,
         "title": "Integrated Chemistry Lab II",
         "instructor": "Drance, Myles",
         "dept": [
@@ -4908,6 +5087,7 @@
         "credits": 1.0
     },
     "13447": {
+        "id": 13447,
         "title": "Computational Chemistry",
         "instructor": "Bendavid, Leah",
         "dept": [
@@ -4931,6 +5111,7 @@
         "credits": 1.0
     },
     "10493": {
+        "id": 10493,
         "title": "Elementary Chinese",
         "instructor": "Carter, Elizabeth",
         "dept": [
@@ -4969,6 +5150,7 @@
         "credits": 1.5
     },
     "10495": {
+        "id": 10495,
         "title": "Advanced Elementary Chinese",
         "instructor": "Du, Wenwei",
         "dept": [
@@ -5007,6 +5189,7 @@
         "credits": 1.5
     },
     "10496": {
+        "id": 10496,
         "title": "Intermediate Chinese",
         "instructor": "Carter, Elizabeth",
         "dept": [
@@ -5045,6 +5228,7 @@
         "credits": 1.5
     },
     "10507": {
+        "id": 10507,
         "title": "Advanced Chinese",
         "instructor": "Carter, Elizabeth",
         "dept": [
@@ -5068,6 +5252,7 @@
         "credits": 1.0
     },
     "10512": {
+        "id": 10512,
         "title": "Chinese Drama and Theatre",
         "instructor": "Du, Wenwei",
         "dept": [
@@ -5088,6 +5273,7 @@
         "credits": 1.0
     },
     "10519": {
+        "id": 10519,
         "title": "Intro Chinese/Japanese Lit",
         "instructor": "Van Norden, Bryan",
         "dept": [
@@ -5111,6 +5297,7 @@
         "credits": 1.0
     },
     "10530": {
+        "id": 10530,
         "title": "Intro to Contemplative Studies",
         "instructor": "Palmer, Carolyn",
         "dept": [
@@ -5134,6 +5321,7 @@
         "credits": 1.0
     },
     "13473": {
+        "id": 13473,
         "title": "Finance for Daily Life",
         "instructor": "Adhia, Nimish",
         "dept": [
@@ -5152,6 +5340,7 @@
         "credits": 0.5
     },
     "10536": {
+        "id": 10536,
         "title": "Programming with Data",
         "instructor": "Gordon, Jonathan",
         "dept": [
@@ -5214,6 +5403,7 @@
         "credits": 1.0
     },
     "10537": {
+        "id": 10537,
         "title": "",
         "instructor": "Erickson, Jacob",
         "dept": [
@@ -5242,6 +5432,7 @@
         "credits": 1.0
     },
     "10538": {
+        "id": 10538,
         "title": "",
         "instructor": "Gommerstadt, Hannah",
         "dept": [
@@ -5270,6 +5461,7 @@
         "credits": 1.0
     },
     "10539": {
+        "id": 10539,
         "title": "Problem-Solving & Abstraction",
         "instructor": "Lemieszewski, Peter",
         "dept": [
@@ -5315,6 +5507,7 @@
         "credits": 1.0
     },
     "10540": {
+        "id": 10540,
         "title": "",
         "instructor": "Lemieszewski, Peter",
         "dept": [
@@ -5343,6 +5536,7 @@
         "credits": 1.0
     },
     "10545": {
+        "id": 10545,
         "title": "Data Structures and Algorithms",
         "instructor": "Newman, Heather",
         "dept": [
@@ -5371,6 +5565,7 @@
         "credits": 1.0
     },
     "10549": {
+        "id": 10549,
         "title": "Foundations/Computer Science",
         "instructor": "Hunsberger, Luke",
         "dept": [
@@ -5399,6 +5594,7 @@
         "credits": 1.0
     },
     "13474": {
+        "id": 13474,
         "title": "Exploring AI",
         "instructor": "Waterman, Jason",
         "dept": [
@@ -5427,6 +5623,7 @@
         "credits": 1.0
     },
     "10551": {
+        "id": 10551,
         "title": "Software Design",
         "instructor": "Pacheco Meireles, Rui",
         "dept": [
@@ -5455,6 +5652,7 @@
         "credits": 1.0
     },
     "10555": {
+        "id": 10555,
         "title": "Theory of Computation",
         "instructor": "Hunsberger, Luke",
         "dept": [
@@ -5478,6 +5676,7 @@
         "credits": 1.0
     },
     "10556": {
+        "id": 10556,
         "title": "Analysis of Algorithms",
         "instructor": "Newman, Heather",
         "dept": [
@@ -5501,6 +5700,7 @@
         "credits": 1.0
     },
     "10558": {
+        "id": 10558,
         "title": "Data and its Discontents",
         "instructor": "Gordon, Jonathan",
         "dept": [
@@ -5525,6 +5725,7 @@
         "credits": 1.0
     },
     "10565": {
+        "id": 10565,
         "title": "Modeling Minds,Brains,Behavior",
         "instructor": "de Leeuw, Joshua",
         "dept": [
@@ -5554,6 +5755,7 @@
         "credits": 1.0
     },
     "10566": {
+        "id": 10566,
         "title": "Compilers",
         "instructor": "Gommerstadt, Hannah",
         "dept": [
@@ -5577,6 +5779,7 @@
         "credits": 1.0
     },
     "13421": {
+        "id": 13421,
         "title": "Computer Networks",
         "instructor": "Pacheco Meireles, Rui",
         "dept": [
@@ -5600,6 +5803,7 @@
         "credits": 1.0
     },
     "10575": {
+        "id": 10575,
         "title": "Social Computing",
         "instructor": "Erickson, Jacob",
         "dept": [
@@ -5623,6 +5827,7 @@
         "credits": 1.0
     },
     "10578": {
+        "id": 10578,
         "title": "Intro Cognitive Science",
         "instructor": "Flusberg, Stephen",
         "dept": [
@@ -5658,6 +5863,7 @@
         "credits": 1.0
     },
     "10579": {
+        "id": 10579,
         "title": "",
         "instructor": "Bergey, Claire Augusta",
         "dept": [
@@ -5681,6 +5887,7 @@
         "credits": 1.0
     },
     "10584": {
+        "id": 10584,
         "title": "Knowledge And Cognition",
         "instructor": "Flusberg, Stephen",
         "dept": [
@@ -5704,6 +5911,7 @@
         "credits": 1.0
     },
     "10585": {
+        "id": 10585,
         "title": "Research Methods/Cognitive Sci",
         "instructor": "de Leeuw, Joshua",
         "dept": [
@@ -5732,6 +5940,7 @@
         "credits": 1.0
     },
     "10602": {
+        "id": 10602,
         "title": "Seminar in Cognitive Science",
         "instructor": "Livingston, Kenneth",
         "dept": [
@@ -5750,6 +5959,7 @@
         "credits": 1.0
     },
     "10605": {
+        "id": 10605,
         "title": "",
         "instructor": "de Leeuw, Joshua",
         "dept": [
@@ -5779,6 +5989,7 @@
         "credits": 1.0
     },
     "10611": {
+        "id": 10611,
         "title": "Introduction to Ballet",
         "instructor": "Gorst, Marisa",
         "dept": [
@@ -5802,6 +6013,7 @@
         "credits": 0.5
     },
     "10613": {
+        "id": 10613,
         "title": "Upper Level Beginner Ballet",
         "instructor": "Mahdaviani, Miriam",
         "dept": [
@@ -5825,6 +6037,7 @@
         "credits": 0.5
     },
     "13268": {
+        "id": 13268,
         "title": "Upper Level Beginner Ballet II",
         "instructor": "Mahdaviani, Miriam",
         "dept": [
@@ -5848,6 +6061,7 @@
         "credits": 0.5
     },
     "10616": {
+        "id": 10616,
         "title": "Low-Intermediate Ballet I",
         "instructor": "Meehan, John",
         "dept": [
@@ -5871,6 +6085,7 @@
         "credits": 0.5
     },
     "10617": {
+        "id": 10617,
         "title": "Low-Intermediate Ballet II",
         "instructor": "Meehan, John",
         "dept": [
@@ -5894,6 +6109,7 @@
         "credits": 0.5
     },
     "10618": {
+        "id": 10618,
         "title": "Movement Analysis",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -5912,6 +6128,7 @@
         "credits": 0.5
     },
     "10619": {
+        "id": 10619,
         "title": "Beginning Jazz",
         "instructor": "Harvie, Lisa",
         "dept": [
@@ -5935,6 +6152,7 @@
         "credits": 0.5
     },
     "10620": {
+        "id": 10620,
         "title": "Beginning Modern Dance",
         "instructor": "Acree, Chelsea",
         "dept": [
@@ -5958,6 +6176,7 @@
         "credits": 0.5
     },
     "10622": {
+        "id": 10622,
         "title": "Advanced Beginning Modern",
         "instructor": "Rooks, Stephen",
         "dept": [
@@ -5981,6 +6200,7 @@
         "credits": 0.5
     },
     "10626": {
+        "id": 10626,
         "title": "Dance Comp/Choreography",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6004,6 +6224,7 @@
         "credits": 0.5
     },
     "12602": {
+        "id": 12602,
         "title": "Conversations in Dance",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6022,6 +6243,7 @@
         "credits": 0.5
     },
     "10627": {
+        "id": 10627,
         "title": "Musical Theater",
         "instructor": "Harvie, Lisa",
         "dept": [
@@ -6046,6 +6268,7 @@
         "credits": 1.0
     },
     "13431": {
+        "id": 13431,
         "title": "Global Dance Forms",
         "instructor": "Rooks, Stephen",
         "dept": [
@@ -6064,6 +6287,7 @@
         "credits": 1.0
     },
     "10628": {
+        "id": 10628,
         "title": "Intermediate Ballet I",
         "instructor": "Meehan, John",
         "dept": [
@@ -6092,6 +6316,7 @@
         "credits": 1.0
     },
     "10629": {
+        "id": 10629,
         "title": "Intermediate Ballet II",
         "instructor": "Meehan, John",
         "dept": [
@@ -6120,6 +6345,7 @@
         "credits": 1.0
     },
     "10630": {
+        "id": 10630,
         "title": "Advanced Ballet I",
         "instructor": "Meehan, John",
         "dept": [
@@ -6148,6 +6374,7 @@
         "credits": 1.0
     },
     "10631": {
+        "id": 10631,
         "title": "Advanced Ballet II",
         "instructor": "Meehan, John",
         "dept": [
@@ -6176,6 +6403,7 @@
         "credits": 1.0
     },
     "10633": {
+        "id": 10633,
         "title": "Intermediate Jazz I",
         "instructor": "Harvie, Lisa",
         "dept": [
@@ -6199,6 +6427,7 @@
         "credits": 0.5
     },
     "10634": {
+        "id": 10634,
         "title": "Intermediate Jazz II",
         "instructor": "Harvie, Lisa",
         "dept": [
@@ -6222,6 +6451,7 @@
         "credits": 0.5
     },
     "10635": {
+        "id": 10635,
         "title": "Hip Hop Dance",
         "instructor": "Alexander, Keith",
         "dept": [
@@ -6245,6 +6475,7 @@
         "credits": 0.5
     },
     "10636": {
+        "id": 10636,
         "title": "Intermediate Hip Hop",
         "instructor": "Alexander, Keith",
         "dept": [
@@ -6268,6 +6499,7 @@
         "credits": 0.5
     },
     "10640": {
+        "id": 10640,
         "title": "Intermed Contemporary Modern I",
         "instructor": "Rooks, Stephen",
         "dept": [
@@ -6291,6 +6523,7 @@
         "credits": 0.5
     },
     "10642": {
+        "id": 10642,
         "title": "Intermediate Contemp Modern II",
         "instructor": "Rooks, Stephen",
         "dept": [
@@ -6314,6 +6547,7 @@
         "credits": 0.5
     },
     "10647": {
+        "id": 10647,
         "title": "Repertory Dance Theatre I",
         "instructor": "Meehan, John",
         "dept": [
@@ -6337,6 +6571,7 @@
         "credits": 1.0
     },
     "10648": {
+        "id": 10648,
         "title": "Repertory Dance Theatre II",
         "instructor": "Meehan, John",
         "dept": [
@@ -6360,6 +6595,7 @@
         "credits": 1.0
     },
     "10649": {
+        "id": 10649,
         "title": "Repertory Dance Theatre III",
         "instructor": "Meehan, John",
         "dept": [
@@ -6383,6 +6619,7 @@
         "credits": 1.0
     },
     "10650": {
+        "id": 10650,
         "title": "Repertory Dance Theatre IV",
         "instructor": "Meehan, John",
         "dept": [
@@ -6406,6 +6643,7 @@
         "credits": 1.0
     },
     "10653": {
+        "id": 10653,
         "title": "Advanced Contemporary Modern I",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6429,6 +6667,7 @@
         "credits": 0.5
     },
     "10654": {
+        "id": 10654,
         "title": "",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6452,6 +6691,7 @@
         "credits": 0.5
     },
     "10655": {
+        "id": 10655,
         "title": "Advanced Contemp. Modern III",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6475,6 +6715,7 @@
         "credits": 0.5
     },
     "10656": {
+        "id": 10656,
         "title": "Advanced Contemp. Modern IV",
         "instructor": "Sachs, Leslie",
         "dept": [
@@ -6498,6 +6739,7 @@
         "credits": 0.5
     },
     "10661": {
+        "id": 10661,
         "title": "Introduction to Stagecraft",
         "instructor": "Hunting, James",
         "dept": [
@@ -6521,6 +6763,7 @@
         "credits": 0.5
     },
     "10665": {
+        "id": 10665,
         "title": "Fundamentals of Design",
         "instructor": "Kelly, Kenisha",
         "dept": [
@@ -6544,6 +6787,7 @@
         "credits": 1.0
     },
     "10666": {
+        "id": 10666,
         "title": "",
         "instructor": "Barrenechea Barreda, Tania",
         "dept": [
@@ -6567,6 +6811,7 @@
         "credits": 1.0
     },
     "10667": {
+        "id": 10667,
         "title": "Our bodies/Our selves",
         "instructor": "Minter, Drew",
         "dept": [
@@ -6591,6 +6836,7 @@
         "credits": 0.5
     },
     "10668": {
+        "id": 10668,
         "title": "The Genius of Chekhov (in Eng)",
         "instructor": "Ungurianu, Dan",
         "dept": [
@@ -6615,6 +6861,7 @@
         "credits": 1.0
     },
     "10671": {
+        "id": 10671,
         "title": "The Actor's Craft",
         "instructor": "Tucker, Shona",
         "dept": [
@@ -6638,6 +6885,7 @@
         "credits": 1.0
     },
     "10674": {
+        "id": 10674,
         "title": "The Actor's Voice",
         "instructor": "Schott, Conrad",
         "dept": [
@@ -6661,6 +6909,7 @@
         "credits": 1.0
     },
     "10676": {
+        "id": 10676,
         "title": "Drapng/Pattrn Devel for Stg Pr",
         "instructor": "Kelly, Kenisha",
         "dept": [
@@ -6684,6 +6933,7 @@
         "credits": 1.0
     },
     "10678": {
+        "id": 10678,
         "title": "Introduction to Playwriting",
         "instructor": "Gil-Sheridan, Peter",
         "dept": [
@@ -6719,6 +6969,7 @@
         "credits": 1.0
     },
     "12764": {
+        "id": 12764,
         "title": "",
         "instructor": "Gil-Sheridan, Peter",
         "dept": [
@@ -6742,6 +6993,7 @@
         "credits": 1.0
     },
     "12603": {
+        "id": 12603,
         "title": "The Director's Art",
         "instructor": "Brenner, Anna",
         "dept": [
@@ -6765,6 +7017,7 @@
         "credits": 1.0
     },
     "10679": {
+        "id": 10679,
         "title": "Stage Management",
         "instructor": "Gillespie, Chelsea",
         "dept": [
@@ -6783,6 +7036,7 @@
         "credits": 1.0
     },
     "10680": {
+        "id": 10680,
         "title": "Sources of World Drama",
         "instructor": "Gurin, Joanna",
         "dept": [
@@ -6806,6 +7060,7 @@
         "credits": 1.0
     },
     "13475": {
+        "id": 13475,
         "title": "Intro to Scenic Design",
         "instructor": "Barrenechea Barreda, Tania",
         "dept": [
@@ -6829,6 +7084,7 @@
         "credits": 1.0
     },
     "10682": {
+        "id": 10682,
         "title": "Intro to Performance Studies",
         "instructor": "Culp, Amanda",
         "dept": [
@@ -6852,6 +7108,7 @@
         "credits": 1.0
     },
     "10686": {
+        "id": 10686,
         "title": "Shakespeare",
         "instructor": "Toscano, Pasquale",
         "dept": [
@@ -6876,6 +7133,7 @@
         "credits": 1.0
     },
     "13253": {
+        "id": 13253,
         "title": "",
         "instructor": "Harvie, Lisa",
         "dept": [
@@ -6900,6 +7158,7 @@
         "credits": 1.0
     },
     "13468": {
+        "id": 13468,
         "title": "African Diasporic Playwrights",
         "instructor": "Olwoch, Patricia",
         "dept": [
@@ -6923,6 +7182,7 @@
         "credits": 1.0
     },
     "10692": {
+        "id": 10692,
         "title": "The Art of Acting: Shakespeare",
         "instructor": "Schott, Conrad",
         "dept": [
@@ -6946,6 +7206,7 @@
         "credits": 1.0
     },
     "10701": {
+        "id": 10701,
         "title": "Imagining Public Performance",
         "instructor": "Gurin, Joanna",
         "dept": [
@@ -6964,6 +7225,7 @@
         "credits": 1.0
     },
     "10706": {
+        "id": 10706,
         "title": "",
         "instructor": "Du, Wenwei",
         "dept": [
@@ -6984,6 +7246,7 @@
         "credits": 1.0
     },
     "10713": {
+        "id": 10713,
         "title": "Introduction to Economics",
         "instructor": "Coombs, Kyle",
         "dept": [
@@ -7019,6 +7282,7 @@
         "credits": 1.0
     },
     "10714": {
+        "id": 10714,
         "title": "",
         "instructor": "Coombs, Kyle",
         "dept": [
@@ -7042,6 +7306,7 @@
         "credits": 1.0
     },
     "10720": {
+        "id": 10720,
         "title": "Macroeconomic Theory",
         "instructor": "Shieh, Harrison",
         "dept": [
@@ -7077,6 +7342,7 @@
         "credits": 1.0
     },
     "10721": {
+        "id": 10721,
         "title": "",
         "instructor": "Shieh, Harrison",
         "dept": [
@@ -7100,6 +7366,7 @@
         "credits": 1.0
     },
     "10723": {
+        "id": 10723,
         "title": "Microeconomic Theory",
         "instructor": "Jehle, Geoffrey",
         "dept": [
@@ -7135,6 +7402,7 @@
         "credits": 1.0
     },
     "10724": {
+        "id": 10724,
         "title": "",
         "instructor": "Jehle, Geoffrey",
         "dept": [
@@ -7158,6 +7426,7 @@
         "credits": 1.0
     },
     "10726": {
+        "id": 10726,
         "title": "Introduction to Econometrics",
         "instructor": "Johnson, Paul",
         "dept": [
@@ -7193,6 +7462,7 @@
         "credits": 1.0
     },
     "10727": {
+        "id": 10727,
         "title": "",
         "instructor": "Johnson, Paul",
         "dept": [
@@ -7216,6 +7486,7 @@
         "credits": 1.0
     },
     "10735": {
+        "id": 10735,
         "title": "Sports Economics",
         "instructor": "Ge, Qi",
         "dept": [
@@ -7239,6 +7510,7 @@
         "credits": 1.0
     },
     "10737": {
+        "id": 10737,
         "title": "Law and Economics",
         "instructor": "Lemon, Andrew",
         "dept": [
@@ -7274,6 +7546,7 @@
         "credits": 1.0
     },
     "10738": {
+        "id": 10738,
         "title": "",
         "instructor": "Lemon, Andrew",
         "dept": [
@@ -7297,6 +7570,7 @@
         "credits": 1.0
     },
     "13341": {
+        "id": 13341,
         "title": "Labor Economics",
         "instructor": "Zhu, Zhengren",
         "dept": [
@@ -7320,6 +7594,7 @@
         "credits": 1.0
     },
     "10743": {
+        "id": 10743,
         "title": "Political Economy",
         "instructor": "Ho, Benjamin",
         "dept": [
@@ -7343,6 +7618,7 @@
         "credits": 1.0
     },
     "10744": {
+        "id": 10744,
         "title": "Environmental Economics",
         "instructor": "Kennett, David",
         "dept": [
@@ -7380,6 +7656,7 @@
         "credits": 1.0
     },
     "10745": {
+        "id": 10745,
         "title": "",
         "instructor": "Kennett, David",
         "dept": [
@@ -7405,6 +7682,7 @@
         "credits": 1.0
     },
     "10747": {
+        "id": 10747,
         "title": "Development Economics",
         "instructor": "Kovvuri, Akhila",
         "dept": [
@@ -7441,6 +7719,7 @@
         "credits": 1.0
     },
     "10748": {
+        "id": 10748,
         "title": "",
         "instructor": "Kovvuri, Akhila",
         "dept": [
@@ -7465,6 +7744,7 @@
         "credits": 1.0
     },
     "13339": {
+        "id": 13339,
         "title": "Data Carpentry for Economist",
         "instructor": "Coombs, Kyle",
         "dept": [
@@ -7488,6 +7768,7 @@
         "credits": 1.0
     },
     "10757": {
+        "id": 10757,
         "title": "Senior Thesis",
         "instructor": "Pearlman, Sarah",
         "dept": [
@@ -7548,6 +7829,7 @@
         "credits": 1.0
     },
     "10764": {
+        "id": 10764,
         "title": "Behavioral Economics",
         "instructor": "Ho, Benjamin",
         "dept": [
@@ -7571,6 +7853,7 @@
         "credits": 1.0
     },
     "10766": {
+        "id": 10766,
         "title": "Intl Trade Theory Policy",
         "instructor": "Jehle, Geoffrey",
         "dept": [
@@ -7594,6 +7877,7 @@
         "credits": 1.0
     },
     "13340": {
+        "id": 13340,
         "title": "Econometrics of Education",
         "instructor": "Zhu, Zhengren",
         "dept": [
@@ -7612,6 +7896,7 @@
         "credits": 1.0
     },
     "13476": {
+        "id": 13476,
         "title": "Food Economics",
         "instructor": "Atwood, Alicia",
         "dept": [
@@ -7630,6 +7915,7 @@
         "credits": 1.0
     },
     "13477": {
+        "id": 13477,
         "title": "Data and Replication",
         "instructor": "Ge, Qi",
         "dept": [
@@ -7648,6 +7934,7 @@
         "credits": 1.0
     },
     "10769": {
+        "id": 10769,
         "title": "Comparative Economics",
         "instructor": "Kennett, David",
         "dept": [
@@ -7671,6 +7958,7 @@
         "credits": 1.0
     },
     "10776": {
+        "id": 10776,
         "title": "Educ/Opportunity in the U.S.",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -7694,6 +7982,7 @@
         "credits": 1.0
     },
     "10778": {
+        "id": 10778,
         "title": "Accessing the Ivory Tower",
         "instructor": "Rueda, Erendira",
         "dept": [
@@ -7718,6 +8007,7 @@
         "credits": 1.0
     },
     "10779": {
+        "id": 10779,
         "title": "Issues/Contemporary Educ",
         "instructor": "Emerick, Mark",
         "dept": [
@@ -7753,6 +8043,7 @@
         "credits": 1.0
     },
     "10780": {
+        "id": 10780,
         "title": "",
         "instructor": "Jeon, Soo Jin",
         "dept": [
@@ -7776,6 +8067,7 @@
         "credits": 1.0
     },
     "10783": {
+        "id": 10783,
         "title": "Intro/Special Education",
         "instructor": "Martin, Kahdeidra",
         "dept": [
@@ -7799,6 +8091,7 @@
         "credits": 1.0
     },
     "13437": {
+        "id": 13437,
         "title": "Beyond Two Languages",
         "instructor": "Jeon, Soo Jin",
         "dept": [
@@ -7822,6 +8115,7 @@
         "credits": 1.0
     },
     "10786": {
+        "id": 10786,
         "title": "",
         "instructor": "Williams Brown, Kimberly",
         "dept": [
@@ -7847,6 +8141,7 @@
         "credits": 1.0
     },
     "10790": {
+        "id": 10790,
         "title": "Our Lives, Our World",
         "instructor": "Hantzopoulos, Maria",
         "dept": [
@@ -7865,6 +8160,7 @@
         "credits": 1.0
     },
     "13342": {
+        "id": 13342,
         "title": "Hello, Dear Enemy",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -7892,6 +8188,7 @@
         "credits": 1.0
     },
     "12729": {
+        "id": 12729,
         "title": "Exploring Language & Literacy",
         "instructor": "Martin, Kahdeidra",
         "dept": [
@@ -7910,6 +8207,7 @@
         "credits": 1.0
     },
     "10793": {
+        "id": 10793,
         "title": "",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -7935,6 +8233,7 @@
         "credits": 1.0
     },
     "10806": {
+        "id": 10806,
         "title": "Teaching Of Reading",
         "instructor": "Jeon, Soo Jin",
         "dept": [
@@ -7953,6 +8252,7 @@
         "credits": 1.0
     },
     "10809": {
+        "id": 10809,
         "title": "Sem: Math/Science/Elem Classrm",
         "instructor": "Del Razo, Jaime",
         "dept": [
@@ -7971,6 +8271,7 @@
         "credits": 1.0
     },
     "10812": {
+        "id": 10812,
         "title": "Language Policy and Plan in Ed",
         "instructor": "Emerick, Mark",
         "dept": [
@@ -7989,6 +8290,7 @@
         "credits": 1.0
     },
     "10814": {
+        "id": 10814,
         "title": "Adolescent Literacy",
         "instructor": "Martin, Kahdeidra",
         "dept": [
@@ -8007,6 +8309,7 @@
         "credits": 1.0
     },
     "12708": {
+        "id": 12708,
         "title": "Sci., Spirit. & Peace: Climate",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -8026,6 +8329,7 @@
         "credits": 1.0
     },
     "10818": {
+        "id": 10818,
         "title": "Multidispln Meth/Adolscnt Educ",
         "instructor": "Hantzopoulos, Maria",
         "dept": [
@@ -8044,6 +8348,7 @@
         "credits": 1.0
     },
     "10821": {
+        "id": 10821,
         "title": "Troubling Girlhood",
         "instructor": "Dunbar, Eve",
         "dept": [
@@ -8067,6 +8372,7 @@
         "credits": 1.0
     },
     "10827": {
+        "id": 10827,
         "title": "Literature X",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -8090,6 +8396,7 @@
         "credits": 1.0
     },
     "12608": {
+        "id": 12608,
         "title": "",
         "instructor": "Shelnutt, Blevin",
         "dept": [
@@ -8113,6 +8420,7 @@
         "credits": 1.0
     },
     "12609": {
+        "id": 12609,
         "title": "",
         "instructor": "Toscano, Pasquale",
         "dept": [
@@ -8136,6 +8444,7 @@
         "credits": 1.0
     },
     "13397": {
+        "id": 13397,
         "title": "Queer Polemics",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -8155,6 +8464,7 @@
         "credits": 0.5
     },
     "10835": {
+        "id": 10835,
         "title": "",
         "instructor": "Kumar, Amitava",
         "dept": [
@@ -8179,6 +8489,7 @@
         "credits": 1.0
     },
     "10836": {
+        "id": 10836,
         "title": "Introductory Creative Writing",
         "instructor": "O'Neill, Tracy",
         "dept": [
@@ -8218,6 +8529,7 @@
         "credits": 1.0
     },
     "10837": {
+        "id": 10837,
         "title": "",
         "instructor": "Chapman, Ryan",
         "dept": [
@@ -8236,6 +8548,7 @@
         "credits": 1.0
     },
     "10838": {
+        "id": 10838,
         "title": "",
         "instructor": "Harmon, Joshua",
         "dept": [
@@ -8254,6 +8567,7 @@
         "credits": 1.0
     },
     "10839": {
+        "id": 10839,
         "title": "",
         "instructor": "Schultz, Matthew",
         "dept": [
@@ -8272,6 +8586,7 @@
         "credits": 1.0
     },
     "10840": {
+        "id": 10840,
         "title": "",
         "instructor": "Shengold, Nina",
         "dept": [
@@ -8290,6 +8605,7 @@
         "credits": 1.0
     },
     "10841": {
+        "id": 10841,
         "title": "",
         "instructor": "Vines, Christine",
         "dept": [
@@ -8308,6 +8624,7 @@
         "credits": 1.0
     },
     "10843": {
+        "id": 10843,
         "title": "Intermediate Creative Writing",
         "instructor": "Chapman, Ryan",
         "dept": [
@@ -8326,6 +8643,7 @@
         "credits": 1.0
     },
     "10844": {
+        "id": 10844,
         "title": "Creative Writing: NonFiction",
         "instructor": "Kumar, Amitava",
         "dept": [
@@ -8344,6 +8662,7 @@
         "credits": 1.0
     },
     "10846": {
+        "id": 10846,
         "title": "Adv Creat Writ:Narrative",
         "instructor": "Means, David",
         "dept": [
@@ -8362,6 +8681,7 @@
         "credits": 1.0
     },
     "10847": {
+        "id": 10847,
         "title": "Adv Creative Writing: Verse",
         "instructor": "Harmon, Joshua",
         "dept": [
@@ -8380,6 +8700,7 @@
         "credits": 1.0
     },
     "10848": {
+        "id": 10848,
         "title": "Pre-modern Drama: before 1800",
         "instructor": "Markus, Zoltan",
         "dept": [
@@ -8403,6 +8724,7 @@
         "credits": 1.0
     },
     "13396": {
+        "id": 13396,
         "title": "Feminist Literary Theory",
         "instructor": "Kane, Jean",
         "dept": [
@@ -8427,6 +8749,7 @@
         "credits": 1.0
     },
     "10851": {
+        "id": 10851,
         "title": "Early British Literature",
         "instructor": "Amodio, Mark",
         "dept": [
@@ -8450,6 +8773,7 @@
         "credits": 1.0
     },
     "13402": {
+        "id": 13402,
         "title": "",
         "instructor": "Reyes Salas, Michael",
         "dept": [
@@ -8474,6 +8798,7 @@
         "credits": 1.0
     },
     "10853": {
+        "id": 10853,
         "title": "American Literature, 1865-1925",
         "instructor": "Graham, Wendy",
         "dept": [
@@ -8498,6 +8823,7 @@
         "credits": 1.0
     },
     "10856": {
+        "id": 10856,
         "title": "",
         "instructor": "Simpson, Tyrone",
         "dept": [
@@ -8522,6 +8848,7 @@
         "credits": 1.0
     },
     "10858": {
+        "id": 10858,
         "title": "",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -8547,6 +8874,7 @@
         "credits": 1.0
     },
     "10862": {
+        "id": 10862,
         "title": "Beowulf",
         "instructor": "Amodio, Mark",
         "dept": [
@@ -8570,6 +8898,7 @@
         "credits": 1.0
     },
     "10866": {
+        "id": 10866,
         "title": "",
         "instructor": "Toscano, Pasquale",
         "dept": [
@@ -8594,6 +8923,7 @@
         "credits": 1.0
     },
     "10867": {
+        "id": 10867,
         "title": "The Enlightenment",
         "instructor": "DeMaria, Robert",
         "dept": [
@@ -8617,6 +8947,7 @@
         "credits": 1.0
     },
     "10869": {
+        "id": 10869,
         "title": "The Age of Romanticism",
         "instructor": "Gotthardt, Marc",
         "dept": [
@@ -8641,6 +8972,7 @@
         "credits": 1.0
     },
     "10872": {
+        "id": 10872,
         "title": "Popular Women Writers",
         "instructor": "Shelnutt, Blevin",
         "dept": [
@@ -8666,6 +8998,7 @@
         "credits": 1.0
     },
     "10873": {
+        "id": 10873,
         "title": "Nineteenth Cent British Novels",
         "instructor": "Lewis, Christian",
         "dept": [
@@ -8690,6 +9023,7 @@
         "credits": 1.0
     },
     "10875": {
+        "id": 10875,
         "title": "Modern British/Irish Lit.",
         "instructor": "Chang, Heesok",
         "dept": [
@@ -8713,6 +9047,7 @@
         "credits": 1.0
     },
     "10876": {
+        "id": 10876,
         "title": "The Novel/English after 1945",
         "instructor": "Marte-Wood, Alden",
         "dept": [
@@ -8737,6 +9072,7 @@
         "credits": 1.0
     },
     "10877": {
+        "id": 10877,
         "title": "Postcolonial Literatures",
         "instructor": "Taylor, Mark",
         "dept": [
@@ -8760,6 +9096,7 @@
         "credits": 1.0
     },
     "13399": {
+        "id": 13399,
         "title": "Scholarly Editing",
         "instructor": "DeMaria, Robert",
         "dept": [
@@ -8778,6 +9115,7 @@
         "credits": 0.5
     },
     "10878": {
+        "id": 10878,
         "title": "Selected Author",
         "instructor": "Chang, Heesok",
         "dept": [
@@ -8801,6 +9139,7 @@
         "credits": 1.0
     },
     "13398": {
+        "id": 13398,
         "title": "Paying (for) Attention",
         "instructor": "Marte-Wood, Alden",
         "dept": [
@@ -8819,6 +9158,7 @@
         "credits": 0.5
     },
     "10881": {
+        "id": 10881,
         "title": "Shakespeare on Screen",
         "instructor": "Markus, Zoltan",
         "dept": [
@@ -8837,6 +9177,7 @@
         "credits": 0.5
     },
     "10885": {
+        "id": 10885,
         "title": "Vassar Crit. Journal Intensive",
         "instructor": "Toscano, Pasquale",
         "dept": [
@@ -8855,6 +9196,7 @@
         "credits": 0.5
     },
     "12611": {
+        "id": 12611,
         "title": "",
         "instructor": "Simpson, Tyrone",
         "dept": [
@@ -8875,6 +9217,7 @@
         "credits": 1.0
     },
     "10888": {
+        "id": 10888,
         "title": "Reading Middlemarch",
         "instructor": "Zlotnick, Susan",
         "dept": [
@@ -8894,6 +9237,7 @@
         "credits": 0.5
     },
     "10896": {
+        "id": 10896,
         "title": "Senior Creative Writing Sem",
         "instructor": "O'Neill, Tracy",
         "dept": [
@@ -8912,6 +9256,7 @@
         "credits": 1.0
     },
     "10905": {
+        "id": 10905,
         "title": "American Modernism",
         "instructor": "Graham, Wendy",
         "dept": [
@@ -8930,6 +9275,7 @@
         "credits": 1.0
     },
     "10907": {
+        "id": 10907,
         "title": "Studies in the Renaissance",
         "instructor": "Markus, Zoltan",
         "dept": [
@@ -8948,6 +9294,7 @@
         "credits": 1.0
     },
     "10909": {
+        "id": 10909,
         "title": "Milton",
         "instructor": "DeMaria, Robert",
         "dept": [
@@ -8966,6 +9313,7 @@
         "credits": 1.0
     },
     "10911": {
+        "id": 10911,
         "title": "Studies in 19th Cent Brit Lit",
         "instructor": "Zlotnick, Susan",
         "dept": [
@@ -8985,6 +9333,7 @@
         "credits": 1.0
     },
     "10917": {
+        "id": 10917,
         "title": "Transnational Literature",
         "instructor": "Marte-Wood, Alden",
         "dept": [
@@ -9003,6 +9352,7 @@
         "credits": 1.0
     },
     "13343": {
+        "id": 13343,
         "title": "Experimental Fiction Laborator",
         "instructor": "O'Neill, Tracy",
         "dept": [
@@ -9021,6 +9371,7 @@
         "credits": 0.5
     },
     "10918": {
+        "id": 10918,
         "title": "Nostalgia",
         "instructor": "Taylor, Mark",
         "dept": [
@@ -9039,6 +9390,7 @@
         "credits": 1.0
     },
     "13400": {
+        "id": 13400,
         "title": "True Crime",
         "instructor": "Graham, Wendy",
         "dept": [
@@ -9057,6 +9409,7 @@
         "credits": 0.5
     },
     "10923": {
+        "id": 10923,
         "title": "Global Change/Sustainability",
         "instructor": "Knights, Deon",
         "dept": [
@@ -9080,6 +9433,7 @@
         "credits": 1.0
     },
     "10925": {
+        "id": 10925,
         "title": "Essentials/Environmental Scnce",
         "instructor": "Knights, Deon",
         "dept": [
@@ -9108,6 +9462,7 @@
         "credits": 1.0
     },
     "10927": {
+        "id": 10927,
         "title": "Environmentalism/Perspective",
         "instructor": "Batur, Pinar",
         "dept": [
@@ -9131,6 +9486,7 @@
         "credits": 1.0
     },
     "10928": {
+        "id": 10928,
         "title": "Fluid Earth:",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -9156,6 +9512,7 @@
         "credits": 1.0
     },
     "13480": {
+        "id": 13480,
         "title": "Meroir: Place and Identity",
         "instructor": "Parker, Thomas",
         "dept": [
@@ -9180,6 +9537,7 @@
         "credits": 1.0
     },
     "10933": {
+        "id": 10933,
         "title": "",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -9206,6 +9564,7 @@
         "credits": 1.0
     },
     "13319": {
+        "id": 13319,
         "title": "",
         "instructor": "Marte-Wood, Alden",
         "dept": [
@@ -9230,6 +9589,7 @@
         "credits": 1.0
     },
     "12612": {
+        "id": 12612,
         "title": "",
         "instructor": "Kennett, David",
         "dept": [
@@ -9255,6 +9615,7 @@
         "credits": 1.0
     },
     "12613": {
+        "id": 12613,
         "title": "",
         "instructor": "Kennett, David",
         "dept": [
@@ -9280,6 +9641,7 @@
         "credits": 1.0
     },
     "10953": {
+        "id": 10953,
         "title": "Thesis",
         "instructor": "",
         "dept": [
@@ -9298,6 +9660,7 @@
         "credits": 0.5
     },
     "13344": {
+        "id": 13344,
         "title": "",
         "instructor": "Gansworth, Leora",
         "dept": [
@@ -9317,6 +9680,7 @@
         "credits": 0.5
     },
     "13345": {
+        "id": 13345,
         "title": "Food Fights",
         "instructor": "Batur, Pinar",
         "dept": [
@@ -9336,6 +9700,7 @@
         "credits": 1.0
     },
     "10970": {
+        "id": 10970,
         "title": "",
         "instructor": "Ronsheim, Margaret",
         "dept": [
@@ -9360,6 +9725,7 @@
         "credits": 1.0
     },
     "13448": {
+        "id": 13448,
         "title": "Ocean-Based Climate Solutions",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -9379,6 +9745,7 @@
         "credits": 1.0
     },
     "13407": {
+        "id": 13407,
         "title": "",
         "instructor": "Hughey, Myra",
         "dept": [
@@ -9398,6 +9765,7 @@
         "credits": 1.0
     },
     "12709": {
+        "id": 12709,
         "title": "",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -9417,6 +9785,7 @@
         "credits": 1.0
     },
     "10984": {
+        "id": 10984,
         "title": "The Solid Earth: Physical Geol",
         "instructor": "Patwardhan, Kaustubh",
         "dept": [
@@ -9446,6 +9815,7 @@
         "credits": 1.0
     },
     "10986": {
+        "id": 10986,
         "title": "",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -9471,6 +9841,7 @@
         "credits": 1.0
     },
     "10989": {
+        "id": 10989,
         "title": "Earth Materials",
         "instructor": "Zayac, John",
         "dept": [
@@ -9499,6 +9870,7 @@
         "credits": 1.0
     },
     "10994": {
+        "id": 10994,
         "title": "GIS: Spatial Analysis",
         "instructor": "Cunningham, Mary Ann",
         "dept": [
@@ -9528,6 +9900,7 @@
         "credits": 1.0
     },
     "10996": {
+        "id": 10996,
         "title": "Remote Sensing",
         "instructor": "Cunningham, Mary Ann",
         "dept": [
@@ -9552,6 +9925,7 @@
         "credits": 0.5
     },
     "10997": {
+        "id": 10997,
         "title": "Geomorphology",
         "instructor": "Menking, Kirsten",
         "dept": [
@@ -9581,6 +9955,7 @@
         "credits": 1.0
     },
     "13336": {
+        "id": 13336,
         "title": "",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -9600,6 +9975,7 @@
         "credits": 1.0
     },
     "13338": {
+        "id": 13338,
         "title": "Planetary Geology",
         "instructor": "McGovern, Patrick",
         "dept": [
@@ -9618,6 +9994,7 @@
         "credits": 1.0
     },
     "13337": {
+        "id": 13337,
         "title": "The Geology of Ceramics",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -9636,6 +10013,7 @@
         "credits": 0.5
     },
     "11026": {
+        "id": 11026,
         "title": "Elementary French",
         "instructor": "Brancky, Anne",
         "dept": [
@@ -9674,6 +10052,7 @@
         "credits": 1.0
     },
     "11029": {
+        "id": 11029,
         "title": "Intermediate French I",
         "instructor": "Smith, Jackson",
         "dept": [
@@ -9697,6 +10076,7 @@
         "credits": 1.0
     },
     "11030": {
+        "id": 11030,
         "title": "Intermediate French II",
         "instructor": "Kaur, Rupinder",
         "dept": [
@@ -9720,6 +10100,7 @@
         "credits": 1.0
     },
     "11033": {
+        "id": 11033,
         "title": "Francphne Wrld:Text,Sound,Imag",
         "instructor": "Parker, Thomas",
         "dept": [
@@ -9743,6 +10124,7 @@
         "credits": 1.0
     },
     "11034": {
+        "id": 11034,
         "title": "Reading Literature and Film",
         "instructor": "Celerier, Patricia-Pia",
         "dept": [
@@ -9766,6 +10148,7 @@
         "credits": 1.0
     },
     "11036": {
+        "id": 11036,
         "title": "A History of Happiness",
         "instructor": "Kaur, Rupinder",
         "dept": [
@@ -9789,6 +10172,7 @@
         "credits": 1.0
     },
     "13481": {
+        "id": 13481,
         "title": "",
         "instructor": "Parker, Thomas",
         "dept": [
@@ -9813,6 +10197,7 @@
         "credits": 1.0
     },
     "13314": {
+        "id": 13314,
         "title": "Accelerated Intermed. French",
         "instructor": "Cullen, Terrence",
         "dept": [
@@ -9851,6 +10236,7 @@
         "credits": 1.0
     },
     "12700": {
+        "id": 12700,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -9876,6 +10262,7 @@
         "credits": 0.5
     },
     "12617": {
+        "id": 12617,
         "title": "Reimagining the Salon",
         "instructor": "Kaur, Rupinder",
         "dept": [
@@ -9894,6 +10281,7 @@
         "credits": 0.5
     },
     "11052": {
+        "id": 11052,
         "title": "Making Love in the Middle Ages",
         "instructor": "Cullen, Terrence",
         "dept": [
@@ -9912,6 +10300,7 @@
         "credits": 1.0
     },
     "11056": {
+        "id": 11056,
         "title": "Cine-verite?",
         "instructor": "Celerier, Patricia-Pia",
         "dept": [
@@ -9930,6 +10319,7 @@
         "credits": 1.0
     },
     "11060": {
+        "id": 11060,
         "title": "Post-Study Away Projects",
         "instructor": "Celerier, Patricia-Pia",
         "dept": [
@@ -9948,6 +10338,7 @@
         "credits": 0.5
     },
     "11066": {
+        "id": 11066,
         "title": "Introduction to Screen Arts",
         "instructor": "Stein, Erica",
         "dept": [
@@ -9976,6 +10367,7 @@
         "credits": 1.0
     },
     "13451": {
+        "id": 13451,
         "title": "Shot Composition",
         "instructor": "Ford, Yance",
         "dept": [
@@ -9994,6 +10386,7 @@
         "credits": 1.0
     },
     "13432": {
+        "id": 13432,
         "title": "The Art of Attention",
         "instructor": "Elsaesser, Carl",
         "dept": [
@@ -10012,6 +10405,7 @@
         "credits": 1.0
     },
     "11070": {
+        "id": 11070,
         "title": "World Cinema",
         "instructor": "Mask, Mia",
         "dept": [
@@ -10040,6 +10434,7 @@
         "credits": 1.0
     },
     "11077": {
+        "id": 11077,
         "title": "Cinemas and Urbanisms",
         "instructor": "Stein, Erica",
         "dept": [
@@ -10086,6 +10481,7 @@
         "credits": 1.0
     },
     "12621": {
+        "id": 12621,
         "title": "Sculpting Images in Time",
         "instructor": "Elsaesser, Carl",
         "dept": [
@@ -10104,6 +10500,7 @@
         "credits": 1.0
     },
     "11088": {
+        "id": 11088,
         "title": "Audio Narratives",
         "instructor": "Ford, Yance",
         "dept": [
@@ -10123,6 +10520,7 @@
         "credits": 1.0
     },
     "11090": {
+        "id": 11090,
         "title": "American Television History",
         "instructor": "Model, Katherine",
         "dept": [
@@ -10159,6 +10557,7 @@
         "credits": 1.0
     },
     "11091": {
+        "id": 11091,
         "title": "Documentary:History/Aesthetics",
         "instructor": "Model, Katherine",
         "dept": [
@@ -10187,6 +10586,7 @@
         "credits": 1.0
     },
     "11093": {
+        "id": 11093,
         "title": "",
         "instructor": "Harvey, Sophia",
         "dept": [
@@ -10216,6 +10616,7 @@
         "credits": 1.0
     },
     "13450": {
+        "id": 13450,
         "title": "Film Editing",
         "instructor": "Iris, Denise",
         "dept": [
@@ -10234,6 +10635,7 @@
         "credits": 1.0
     },
     "13449": {
+        "id": 13449,
         "title": "Cinematography",
         "instructor": "Elsaesser, Carl",
         "dept": [
@@ -10252,6 +10654,7 @@
         "credits": 1.0
     },
     "13452": {
+        "id": 13452,
         "title": "Filming Therapy",
         "instructor": "Model, Katherine",
         "dept": [
@@ -10281,6 +10684,7 @@
         "credits": 1.0
     },
     "11101": {
+        "id": 11101,
         "title": "Advanced Screenwriting",
         "instructor": "Muszynski, Joseph",
         "dept": [
@@ -10304,6 +10708,7 @@
         "credits": 1.0
     },
     "11102": {
+        "id": 11102,
         "title": "Cinema Modes",
         "instructor": "Iris, Denise",
         "dept": [
@@ -10322,6 +10727,7 @@
         "credits": 1.0
     },
     "11103": {
+        "id": 11103,
         "title": "Senior Project: Fiction",
         "instructor": "Ford, Yance",
         "dept": [
@@ -10340,6 +10746,7 @@
         "credits": 1.0
     },
     "11105": {
+        "id": 11105,
         "title": "Celebrity and Power",
         "instructor": "Mask, Mia",
         "dept": [
@@ -10363,6 +10770,7 @@
         "credits": 1.0
     },
     "11109": {
+        "id": 11109,
         "title": "Sensuous Theory Writing Wrkshp",
         "instructor": "Harvey, Sophia",
         "dept": [
@@ -10381,6 +10789,7 @@
         "credits": 0.5
     },
     "11111": {
+        "id": 11111,
         "title": "Research Seminar",
         "instructor": "Harvey, Sophia",
         "dept": [
@@ -10404,6 +10813,7 @@
         "credits": 1.0
     },
     "11114": {
+        "id": 11114,
         "title": "Global Geography",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -10428,6 +10838,7 @@
         "credits": 1.0
     },
     "11116": {
+        "id": 11116,
         "title": "",
         "instructor": "Patwardhan, Kaustubh",
         "dept": [
@@ -10457,6 +10868,7 @@
         "credits": 1.0
     },
     "11118": {
+        "id": 11118,
         "title": "",
         "instructor": "Haynes, Laura",
         "dept": [
@@ -10482,6 +10894,7 @@
         "credits": 1.0
     },
     "11121": {
+        "id": 11121,
         "title": "",
         "instructor": "Cunningham, Mary Ann",
         "dept": [
@@ -10511,6 +10924,7 @@
         "credits": 1.0
     },
     "11123": {
+        "id": 11123,
         "title": "",
         "instructor": "Cunningham, Mary Ann",
         "dept": [
@@ -10535,6 +10949,7 @@
         "credits": 0.5
     },
     "11125": {
+        "id": 11125,
         "title": "",
         "instructor": "Menking, Kirsten",
         "dept": [
@@ -10564,6 +10979,7 @@
         "credits": 1.0
     },
     "11127": {
+        "id": 11127,
         "title": "",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -10590,6 +11006,7 @@
         "credits": 1.0
     },
     "12625": {
+        "id": 12625,
         "title": "",
         "instructor": "Gansworth, Leora",
         "dept": [
@@ -10614,6 +11031,7 @@
         "credits": 1.0
     },
     "12713": {
+        "id": 12713,
         "title": "American Landscapes",
         "instructor": "Elrick, John",
         "dept": [
@@ -10638,6 +11056,7 @@
         "credits": 1.0
     },
     "13459": {
+        "id": 13459,
         "title": "Latin America & The Caribbean",
         "instructor": "Rubin, Benjamin",
         "dept": [
@@ -10662,6 +11081,7 @@
         "credits": 1.0
     },
     "13453": {
+        "id": 13453,
         "title": "Energy and Empire",
         "instructor": "Rubin, Benjamin",
         "dept": [
@@ -10685,6 +11105,7 @@
         "credits": 1.0
     },
     "11145": {
+        "id": 11145,
         "title": "",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -10703,6 +11124,7 @@
         "credits": 1.0
     },
     "11147": {
+        "id": 11147,
         "title": "Advanced Urban/Regionl Studies",
         "instructor": "Cunningham, Mary Ann",
         "dept": [
@@ -10721,6 +11143,7 @@
         "credits": 1.0
     },
     "11149": {
+        "id": 11149,
         "title": "Geography of Social Movements",
         "instructor": "Blickstein, Susan",
         "dept": [
@@ -10740,6 +11163,7 @@
         "credits": 1.0
     },
     "11153": {
+        "id": 11153,
         "title": "Elementary German",
         "instructor": "von der Emde, Silke",
         "dept": [
@@ -10785,6 +11209,7 @@
         "credits": 1.0
     },
     "11154": {
+        "id": 11154,
         "title": "",
         "instructor": "Mayer, Anna",
         "dept": [
@@ -10813,6 +11238,7 @@
         "credits": 1.0
     },
     "11156": {
+        "id": 11156,
         "title": "Intermediate German II",
         "instructor": "Mayer, Anna",
         "dept": [
@@ -10841,6 +11267,7 @@
         "credits": 1.0
     },
     "11159": {
+        "id": 11159,
         "title": "The German Gothic",
         "instructor": "Schreiber, Elliott",
         "dept": [
@@ -10864,6 +11291,7 @@
         "credits": 1.0
     },
     "11162": {
+        "id": 11162,
         "title": "To Catan and Beyond:",
         "instructor": "Schreiber, Elliott",
         "dept": [
@@ -10882,6 +11310,7 @@
         "credits": 1.0
     },
     "13438": {
+        "id": 13438,
         "title": "Mediating Anne Frank",
         "instructor": "Schreiber, Elliott",
         "dept": [
@@ -10907,6 +11336,7 @@
         "credits": 1.0
     },
     "11167": {
+        "id": 11167,
         "title": "Senior Colloquium",
         "instructor": "von der Emde, Silke",
         "dept": [
@@ -10930,6 +11360,7 @@
         "credits": 1.0
     },
     "13423": {
+        "id": 13423,
         "title": "",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -10956,6 +11387,7 @@
         "credits": 1.0
     },
     "11174": {
+        "id": 11174,
         "title": "",
         "instructor": "Graham, Wendy",
         "dept": [
@@ -10980,6 +11412,7 @@
         "credits": 1.0
     },
     "13409": {
+        "id": 13409,
         "title": "The French Revolution",
         "instructor": "Choudhury, Mita",
         "dept": [
@@ -11004,6 +11437,7 @@
         "credits": 1.0
     },
     "11176": {
+        "id": 11176,
         "title": "",
         "instructor": "Gotthardt, Marc",
         "dept": [
@@ -11028,6 +11462,7 @@
         "credits": 1.0
     },
     "13410": {
+        "id": 13410,
         "title": "Palestine, Christian Zionism",
         "instructor": "Schreier, Joshua",
         "dept": [
@@ -11047,6 +11482,7 @@
         "credits": 1.0
     },
     "13429": {
+        "id": 13429,
         "title": "",
         "instructor": "Shelnutt, Blevin",
         "dept": [
@@ -11072,6 +11508,7 @@
         "credits": 1.0
     },
     "11179": {
+        "id": 11179,
         "title": "",
         "instructor": "Lewis, Christian",
         "dept": [
@@ -11096,6 +11533,7 @@
         "credits": 1.0
     },
     "11185": {
+        "id": 11185,
         "title": "",
         "instructor": "Zlotnick, Susan",
         "dept": [
@@ -11115,6 +11553,7 @@
         "credits": 0.5
     },
     "12734": {
+        "id": 12734,
         "title": "",
         "instructor": "Zlotnick, Susan",
         "dept": [
@@ -11134,6 +11573,7 @@
         "credits": 1.0
     },
     "13317": {
+        "id": 13317,
         "title": "Childhood/Childrn 19C Britain",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -11154,6 +11594,7 @@
         "credits": 1.0
     },
     "12716": {
+        "id": 12716,
         "title": "Intro Greek/Roman Civilization",
         "instructor": "Dozier, Curtis",
         "dept": [
@@ -11182,6 +11623,7 @@
         "credits": 1.0
     },
     "11194": {
+        "id": 11194,
         "title": "Elementary Greek",
         "instructor": "Olsen, Barbara",
         "dept": [
@@ -11215,6 +11657,7 @@
         "credits": 1.0
     },
     "11198": {
+        "id": 11198,
         "title": "Elementary Latin",
         "instructor": "Rice, Carl",
         "dept": [
@@ -11248,6 +11691,7 @@
         "credits": 1.0
     },
     "11202": {
+        "id": 11202,
         "title": "History of the Ancient Greeks",
         "instructor": "Olsen, Barbara",
         "dept": [
@@ -11272,6 +11716,7 @@
         "credits": 1.0
     },
     "12631": {
+        "id": 12631,
         "title": "Intermediate Ancient Greek",
         "instructor": "Olsen, Barbara",
         "dept": [
@@ -11295,6 +11740,7 @@
         "credits": 1.0
     },
     "13406": {
+        "id": 13406,
         "title": "",
         "instructor": "Beisaw, April",
         "dept": [
@@ -11319,6 +11765,7 @@
         "credits": 1.0
     },
     "13349": {
+        "id": 13349,
         "title": "",
         "instructor": "Morrison, Rachel",
         "dept": [
@@ -11344,6 +11791,7 @@
         "credits": 1.0
     },
     "13457": {
+        "id": 13457,
         "title": "",
         "instructor": "Benson, Bailey",
         "dept": [
@@ -11369,6 +11817,7 @@
         "credits": 1.0
     },
     "11214": {
+        "id": 11214,
         "title": "",
         "instructor": "Benson, Bailey",
         "dept": [
@@ -11389,6 +11838,7 @@
         "credits": 1.0
     },
     "11215": {
+        "id": 11215,
         "title": "Advanced Greek",
         "instructor": "Olsen, Barbara",
         "dept": [
@@ -11412,6 +11862,7 @@
         "credits": 1.0
     },
     "11217": {
+        "id": 11217,
         "title": "Anne Carson",
         "instructor": "Friedman, Rachel",
         "dept": [
@@ -11430,6 +11881,7 @@
         "credits": 0.5
     },
     "13347": {
+        "id": 13347,
         "title": "Tacitus",
         "instructor": "Rice, Carl",
         "dept": [
@@ -11453,6 +11905,7 @@
         "credits": 1.0
     },
     "13348": {
+        "id": 13348,
         "title": "",
         "instructor": "Dozier, Curtis",
         "dept": [
@@ -11478,6 +11931,7 @@
         "credits": 1.0
     },
     "11219": {
+        "id": 11219,
         "title": "Elementary Hebrew",
         "instructor": "Veto, Agnes",
         "dept": [
@@ -11511,6 +11965,7 @@
         "credits": 1.0
     },
     "11224": {
+        "id": 11224,
         "title": "Elementary Spanish Lang",
         "instructor": "Azcarate, George",
         "dept": [
@@ -11576,6 +12031,7 @@
         "credits": 1.0
     },
     "11225": {
+        "id": 11225,
         "title": "",
         "instructor": "Badessi, Omar",
         "dept": [
@@ -11614,6 +12070,7 @@
         "credits": 1.0
     },
     "11226": {
+        "id": 11226,
         "title": "Intermediate Spanish",
         "instructor": "Badessi, Omar",
         "dept": [
@@ -11659,6 +12116,7 @@
         "credits": 1.0
     },
     "11227": {
+        "id": 11227,
         "title": "",
         "instructor": "Nicdao, Matthew Arnold",
         "dept": [
@@ -11687,6 +12145,7 @@
         "credits": 1.0
     },
     "11229": {
+        "id": 11229,
         "title": "Undoing Patriarchy",
         "instructor": "Madariaga, Montserrat",
         "dept": [
@@ -11722,6 +12181,7 @@
         "credits": 1.0
     },
     "11230": {
+        "id": 11230,
         "title": "",
         "instructor": "Madariaga, Montserrat",
         "dept": [
@@ -11745,6 +12205,7 @@
         "credits": 1.0
     },
     "11232": {
+        "id": 11232,
         "title": "Fiction and Nonfiction",
         "instructor": "Aronna, Michael",
         "dept": [
@@ -11780,6 +12241,7 @@
         "credits": 1.0
     },
     "11233": {
+        "id": 11233,
         "title": "",
         "instructor": "Aronna, Michael",
         "dept": [
@@ -11803,6 +12265,7 @@
         "credits": 1.0
     },
     "11235": {
+        "id": 11235,
         "title": "Advanced Grammar/Composition",
         "instructor": "Labrozzi, Ryan",
         "dept": [
@@ -11826,6 +12289,7 @@
         "credits": 1.0
     },
     "11240": {
+        "id": 11240,
         "title": "Mexico on the Silver Screen",
         "instructor": "Azcarate, George",
         "dept": [
@@ -11850,6 +12314,7 @@
         "credits": 1.0
     },
     "13479": {
+        "id": 13479,
         "title": "Spanish Linguistics",
         "instructor": "Labrozzi, Ryan",
         "dept": [
@@ -11868,6 +12333,7 @@
         "credits": 1.0
     },
     "11256": {
+        "id": 11256,
         "title": "Imagining Spain in the 19th Ce",
         "instructor": "Nicdao, Matthew Arnold",
         "dept": [
@@ -11887,6 +12353,7 @@
         "credits": 1.0
     },
     "13350": {
+        "id": 13350,
         "title": "",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -11913,6 +12380,7 @@
         "credits": 1.0
     },
     "13351": {
+        "id": 13351,
         "title": "",
         "instructor": "Smyth, Noel",
         "dept": [
@@ -11937,6 +12405,7 @@
         "credits": 1.0
     },
     "11279": {
+        "id": 11279,
         "title": "Root Palestine-Israel Conflict",
         "instructor": "Schreier, Joshua",
         "dept": [
@@ -11961,6 +12430,7 @@
         "credits": 1.0
     },
     "11281": {
+        "id": 11281,
         "title": "",
         "instructor": "Olsen, Barbara",
         "dept": [
@@ -11985,6 +12455,7 @@
         "credits": 1.0
     },
     "13354": {
+        "id": 13354,
         "title": "Origins of Totalitarianism",
         "instructor": "Solovy, Anna Jayne",
         "dept": [
@@ -12003,6 +12474,7 @@
         "credits": 1.0
     },
     "11283": {
+        "id": 11283,
         "title": "Medieval Science & Technology",
         "instructor": "Bisaha, Nancy",
         "dept": [
@@ -12028,6 +12500,7 @@
         "credits": 1.0
     },
     "13352": {
+        "id": 13352,
         "title": "",
         "instructor": "Choudhury, Mita",
         "dept": [
@@ -12052,6 +12525,7 @@
         "credits": 1.0
     },
     "12640": {
+        "id": 12640,
         "title": "Fin-de-Siecle Vienna",
         "instructor": "Solovy, Anna Jayne",
         "dept": [
@@ -12076,6 +12550,7 @@
         "credits": 1.0
     },
     "11298": {
+        "id": 11298,
         "title": "",
         "instructor": "Fields, Whitney",
         "dept": [
@@ -12100,6 +12575,7 @@
         "credits": 1.0
     },
     "13353": {
+        "id": 13353,
         "title": "",
         "instructor": "Shih, Ashanti",
         "dept": [
@@ -12125,6 +12601,7 @@
         "credits": 1.0
     },
     "13356": {
+        "id": 13356,
         "title": "",
         "instructor": "Schreier, Joshua",
         "dept": [
@@ -12144,6 +12621,7 @@
         "credits": 1.0
     },
     "11300": {
+        "id": 11300,
         "title": "History/American Foreign Reltn",
         "instructor": "Brigham, Robert",
         "dept": [
@@ -12167,6 +12645,7 @@
         "credits": 1.0
     },
     "11311": {
+        "id": 11311,
         "title": "Revolutionary Amer. 1750-1800",
         "instructor": "Smyth, Noel",
         "dept": [
@@ -12190,6 +12669,7 @@
         "credits": 1.0
     },
     "11320": {
+        "id": 11320,
         "title": "",
         "instructor": "Bisaha, Nancy",
         "dept": [
@@ -12208,6 +12688,7 @@
         "credits": 1.0
     },
     "11321": {
+        "id": 11321,
         "title": "",
         "instructor": "Brigham, Robert",
         "dept": [
@@ -12226,6 +12707,7 @@
         "credits": 1.0
     },
     "11322": {
+        "id": 11322,
         "title": "",
         "instructor": "Choudhury, Mita",
         "dept": [
@@ -12244,6 +12726,7 @@
         "credits": 1.0
     },
     "11323": {
+        "id": 11323,
         "title": "",
         "instructor": "Shih, Ashanti",
         "dept": [
@@ -12262,6 +12745,7 @@
         "credits": 1.0
     },
     "11324": {
+        "id": 11324,
         "title": "",
         "instructor": "Pohl, Michaela",
         "dept": [
@@ -12280,6 +12764,7 @@
         "credits": 1.0
     },
     "13357": {
+        "id": 13357,
         "title": "",
         "instructor": "Rashid, Ismail",
         "dept": [
@@ -12299,6 +12784,7 @@
         "credits": 1.0
     },
     "13355": {
+        "id": 13355,
         "title": "Living for the City:",
         "instructor": "Fields, Whitney",
         "dept": [
@@ -12319,6 +12805,7 @@
         "credits": 1.0
     },
     "11332": {
+        "id": 11332,
         "title": "",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -12339,6 +12826,7 @@
         "credits": 1.0
     },
     "12647": {
+        "id": 12647,
         "title": "Fascism in Twentieth Century",
         "instructor": "Solovy, Anna Jayne",
         "dept": [
@@ -12358,6 +12846,7 @@
         "credits": 1.0
     },
     "11337": {
+        "id": 11337,
         "title": "The Modern Middle East",
         "instructor": "Schreier, Joshua",
         "dept": [
@@ -12376,6 +12865,7 @@
         "credits": 1.0
     },
     "11349": {
+        "id": 11349,
         "title": "",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -12400,6 +12890,7 @@
         "credits": 1.0
     },
     "11351": {
+        "id": 11351,
         "title": "Perspectives in Intl Studies",
         "instructor": "Rashid, Mariam",
         "dept": [
@@ -12435,6 +12926,7 @@
         "credits": 1.0
     },
     "11352": {
+        "id": 11352,
         "title": "",
         "instructor": "Bren, Paulina",
         "dept": [
@@ -12458,6 +12950,7 @@
         "credits": 1.0
     },
     "11354": {
+        "id": 11354,
         "title": "Intro to Migration",
         "instructor": "Rashid, Mariam",
         "dept": [
@@ -12481,6 +12974,7 @@
         "credits": 1.0
     },
     "11359": {
+        "id": 11359,
         "title": "",
         "instructor": "Zhou, Yu",
         "dept": [
@@ -12507,6 +13001,7 @@
         "credits": 1.0
     },
     "13413": {
+        "id": 13413,
         "title": "",
         "instructor": "Anatrone, Sole",
         "dept": [
@@ -12533,6 +13028,7 @@
         "credits": 1.0
     },
     "11361": {
+        "id": 11361,
         "title": "National Model United Nations",
         "instructor": "Murray, Matthew",
         "dept": [
@@ -12551,6 +13047,7 @@
         "credits": 1.0
     },
     "11362": {
+        "id": 11362,
         "title": "",
         "instructor": "Moon, Seungsook",
         "dept": [
@@ -12576,6 +13073,7 @@
         "credits": 1.0
     },
     "13415": {
+        "id": 13415,
         "title": "",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -12603,6 +13101,7 @@
         "credits": 1.0
     },
     "11372": {
+        "id": 11372,
         "title": "",
         "instructor": "Kovvuri, Akhila",
         "dept": [
@@ -12627,6 +13126,7 @@
         "credits": 1.0
     },
     "11373": {
+        "id": 11373,
         "title": "",
         "instructor": "Kovvuri, Akhila",
         "dept": [
@@ -12651,6 +13151,7 @@
         "credits": 1.0
     },
     "11374": {
+        "id": 11374,
         "title": "",
         "instructor": "Ardizzone, Leonisa",
         "dept": [
@@ -12676,6 +13177,7 @@
         "credits": 1.0
     },
     "13441": {
+        "id": 13441,
         "title": "",
         "instructor": "Al-Haddad, Tagreed",
         "dept": [
@@ -12700,6 +13202,7 @@
         "credits": 1.0
     },
     "12747": {
+        "id": 12747,
         "title": "",
         "instructor": "Solovy, Anna Jayne",
         "dept": [
@@ -12719,6 +13222,7 @@
         "credits": 1.0
     },
     "12650": {
+        "id": 12650,
         "title": "",
         "instructor": "Blickstein, Susan",
         "dept": [
@@ -12738,6 +13242,7 @@
         "credits": 1.0
     },
     "13358": {
+        "id": 13358,
         "title": "",
         "instructor": "Dozier, Curtis",
         "dept": [
@@ -12762,6 +13267,7 @@
         "credits": 1.0
     },
     "11387": {
+        "id": 11387,
         "title": "Elementary Italian",
         "instructor": "Sassi, Mario",
         "dept": [
@@ -12827,6 +13333,7 @@
         "credits": 1.0
     },
     "11388": {
+        "id": 11388,
         "title": "",
         "instructor": "Anatrone, Sole",
         "dept": [
@@ -12865,6 +13372,7 @@
         "credits": 1.0
     },
     "11392": {
+        "id": 11392,
         "title": "Accelerated Elementary Italian",
         "instructor": "Sassi, Mario",
         "dept": [
@@ -12903,6 +13411,7 @@
         "credits": 1.0
     },
     "11398": {
+        "id": 11398,
         "title": "Intermediate Italian II",
         "instructor": "Gelmi, Alberto",
         "dept": [
@@ -12926,6 +13435,7 @@
         "credits": 1.0
     },
     "11402": {
+        "id": 11402,
         "title": "Italian Journeys",
         "instructor": "Gelmi, Alberto",
         "dept": [
@@ -12949,6 +13459,7 @@
         "credits": 1.0
     },
     "11403": {
+        "id": 11403,
         "title": "",
         "instructor": "Elet, Yvonne",
         "dept": [
@@ -12973,6 +13484,7 @@
         "credits": 1.0
     },
     "13359": {
+        "id": 13359,
         "title": "",
         "instructor": "Anatrone, Sole",
         "dept": [
@@ -12997,6 +13509,7 @@
         "credits": 1.0
     },
     "11413": {
+        "id": 11413,
         "title": "Italians and their Languages",
         "instructor": "Gelmi, Alberto",
         "dept": [
@@ -13020,6 +13533,7 @@
         "credits": 1.0
     },
     "11420": {
+        "id": 11420,
         "title": "Elementary Japanese",
         "instructor": "Kennedy, Chizu",
         "dept": [
@@ -13085,6 +13599,7 @@
         "credits": 1.5
     },
     "11421": {
+        "id": 11421,
         "title": "",
         "instructor": "Kennedy, Chizu",
         "dept": [
@@ -13123,6 +13638,7 @@
         "credits": 1.5
     },
     "11422": {
+        "id": 11422,
         "title": "Intermediate Japanese",
         "instructor": "Matsubara, Yuko",
         "dept": [
@@ -13188,6 +13704,7 @@
         "credits": 1.5
     },
     "11423": {
+        "id": 11423,
         "title": "",
         "instructor": "Matsubara, Yuko",
         "dept": [
@@ -13226,6 +13743,7 @@
         "credits": 1.5
     },
     "11431": {
+        "id": 11431,
         "title": "Advanced Japanese",
         "instructor": "Matsubara, Yuko",
         "dept": [
@@ -13254,6 +13772,7 @@
         "credits": 1.0
     },
     "11434": {
+        "id": 11434,
         "title": "Adv Reading Orig Literary Wrks",
         "instructor": "Dollase, Hiromi",
         "dept": [
@@ -13282,6 +13801,7 @@
         "credits": 1.0
     },
     "11435": {
+        "id": 11435,
         "title": "",
         "instructor": "Dollase, Hiromi",
         "dept": [
@@ -13301,6 +13821,7 @@
         "credits": 1.0
     },
     "11440": {
+        "id": 11440,
         "title": "JudaismS",
         "instructor": "Epstein, Marc",
         "dept": [
@@ -13325,6 +13846,7 @@
         "credits": 1.0
     },
     "11441": {
+        "id": 11441,
         "title": "JWST Fishman Family Travel Sem",
         "instructor": "Epstein, Marc",
         "dept": [
@@ -13343,6 +13865,7 @@
         "credits": 0.5
     },
     "11448": {
+        "id": 11448,
         "title": "",
         "instructor": "Schreier, Joshua",
         "dept": [
@@ -13367,6 +13890,7 @@
         "credits": 1.0
     },
     "11451": {
+        "id": 11451,
         "title": "Anti-Judaism to Anti-Semitism",
         "instructor": "Veto, Agnes",
         "dept": [
@@ -13391,6 +13915,7 @@
         "credits": 1.0
     },
     "11453": {
+        "id": 11453,
         "title": "Unlocking the Bible",
         "instructor": "Veto, Agnes",
         "dept": [
@@ -13415,6 +13940,7 @@
         "credits": 1.0
     },
     "13439": {
+        "id": 13439,
         "title": "",
         "instructor": "Schreiber, Elliott",
         "dept": [
@@ -13440,6 +13966,7 @@
         "credits": 1.0
     },
     "13360": {
+        "id": 13360,
         "title": "Young People, Gun Violence,",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -13463,6 +13990,7 @@
         "credits": 1.0
     },
     "11465": {
+        "id": 11465,
         "title": "Conceptualizing Latin America",
         "instructor": "Martinez, Candy",
         "dept": [
@@ -13486,6 +14014,7 @@
         "credits": 1.0
     },
     "11467": {
+        "id": 11467,
         "title": "Transnatl Persp on Women&Work",
         "instructor": "Carruyo, Light",
         "dept": [
@@ -13511,6 +14040,7 @@
         "credits": 1.0
     },
     "11470": {
+        "id": 11470,
         "title": "",
         "instructor": "Azcarate, George",
         "dept": [
@@ -13535,6 +14065,7 @@
         "credits": 1.0
     },
     "11471": {
+        "id": 11471,
         "title": "",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -13560,6 +14091,7 @@
         "credits": 1.0
     },
     "12706": {
+        "id": 12706,
         "title": "Women of Color in the US",
         "instructor": "Carter, Kristin",
         "dept": [
@@ -13584,6 +14116,7 @@
         "credits": 1.0
     },
     "11480": {
+        "id": 11480,
         "title": "",
         "instructor": "Martinez, Candy",
         "dept": [
@@ -13608,6 +14141,7 @@
         "credits": 1.0
     },
     "13361": {
+        "id": 13361,
         "title": "",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -13635,6 +14169,7 @@
         "credits": 1.0
     },
     "13470": {
+        "id": 13470,
         "title": "",
         "instructor": "Rubin, Benjamin",
         "dept": [
@@ -13659,6 +14194,7 @@
         "credits": 1.0
     },
     "13362": {
+        "id": 13362,
         "title": "",
         "instructor": "Tavarez, David",
         "dept": [
@@ -13678,6 +14214,7 @@
         "credits": 1.0
     },
     "11499": {
+        "id": 11499,
         "title": "",
         "instructor": "Nicdao, Matthew Arnold",
         "dept": [
@@ -13697,6 +14234,7 @@
         "credits": 1.0
     },
     "11504": {
+        "id": 11504,
         "title": "Topics in Single Variable Calc",
         "instructor": "Hyde, Trevor",
         "dept": [
@@ -13759,6 +14297,7 @@
         "credits": 1.0
     },
     "11505": {
+        "id": 11505,
         "title": "",
         "instructor": "Chaiser, Rachel",
         "dept": [
@@ -13787,6 +14326,7 @@
         "credits": 1.0
     },
     "11506": {
+        "id": 11506,
         "title": "",
         "instructor": "Chaiser, Rachel",
         "dept": [
@@ -13815,6 +14355,7 @@
         "credits": 1.0
     },
     "11509": {
+        "id": 11509,
         "title": "Calc IIB: Sequences and Series",
         "instructor": "Zhu, Qiaofeng",
         "dept": [
@@ -13838,6 +14379,7 @@
         "credits": 0.5
     },
     "11510": {
+        "id": 11510,
         "title": "",
         "instructor": "Zhu, Qiaofeng",
         "dept": [
@@ -13861,6 +14403,7 @@
         "credits": 0.5
     },
     "11511": {
+        "id": 11511,
         "title": "Intro to Statistical Reasoning",
         "instructor": "Green, Aaron",
         "dept": [
@@ -13889,6 +14432,7 @@
         "credits": 1.0
     },
     "11517": {
+        "id": 11517,
         "title": "Multivariable Calculus",
         "instructor": "Zhu, Qiaofeng",
         "dept": [
@@ -13924,6 +14468,7 @@
         "credits": 1.0
     },
     "11518": {
+        "id": 11518,
         "title": "",
         "instructor": "Zhu, Qiaofeng",
         "dept": [
@@ -13947,6 +14492,7 @@
         "credits": 1.0
     },
     "11519": {
+        "id": 11519,
         "title": "Linear Algebra",
         "instructor": "Lotto, Benjamin",
         "dept": [
@@ -14009,6 +14555,7 @@
         "credits": 1.0
     },
     "11520": {
+        "id": 11520,
         "title": "",
         "instructor": "Frank, Natalie",
         "dept": [
@@ -14037,6 +14584,7 @@
         "credits": 1.0
     },
     "11521": {
+        "id": 11521,
         "title": "",
         "instructor": "Frank, Natalie",
         "dept": [
@@ -14065,6 +14613,7 @@
         "credits": 1.0
     },
     "11522": {
+        "id": 11522,
         "title": "Ordinary Diff Eq & Appl",
         "instructor": "Morin, Benjamin",
         "dept": [
@@ -14110,6 +14659,7 @@
         "credits": 1.0
     },
     "11523": {
+        "id": 11523,
         "title": "",
         "instructor": "Morin, Benjamin",
         "dept": [
@@ -14138,6 +14688,7 @@
         "credits": 1.0
     },
     "11525": {
+        "id": 11525,
         "title": "Intro to Statistics",
         "instructor": "Green, Aaron",
         "dept": [
@@ -14166,6 +14717,7 @@
         "credits": 1.0
     },
     "11527": {
+        "id": 11527,
         "title": "Probability",
         "instructor": "Lawson, Jericho",
         "dept": [
@@ -14201,6 +14753,7 @@
         "credits": 1.0
     },
     "11528": {
+        "id": 11528,
         "title": "",
         "instructor": "Chaiser, Rachel",
         "dept": [
@@ -14224,6 +14777,7 @@
         "credits": 1.0
     },
     "11529": {
+        "id": 11529,
         "title": "Applied Statistical Modeling",
         "instructor": "DeFord, Daryl",
         "dept": [
@@ -14269,6 +14823,7 @@
         "credits": 1.0
     },
     "11530": {
+        "id": 11530,
         "title": "",
         "instructor": "DeFord, Daryl",
         "dept": [
@@ -14297,6 +14852,7 @@
         "credits": 1.0
     },
     "11531": {
+        "id": 11531,
         "title": "Intermediate Data Science",
         "instructor": "Kalinowski, Alexander",
         "dept": [
@@ -14320,6 +14876,7 @@
         "credits": 1.0
     },
     "11532": {
+        "id": 11532,
         "title": "Intro to Number Theory",
         "instructor": "Lowrance, Lisa",
         "dept": [
@@ -14343,6 +14900,7 @@
         "credits": 1.0
     },
     "11533": {
+        "id": 11533,
         "title": "Discrete Mathematics",
         "instructor": "Lowrance, Lisa",
         "dept": [
@@ -14366,6 +14924,7 @@
         "credits": 1.0
     },
     "11538": {
+        "id": 11538,
         "title": "Topics in Adv Math and Stats",
         "instructor": "Morin, Benjamin",
         "dept": [
@@ -14420,6 +14979,7 @@
         "credits": 1.0
     },
     "11539": {
+        "id": 11539,
         "title": "",
         "instructor": "Cameron, Jan",
         "dept": [
@@ -14438,6 +14998,7 @@
         "credits": 1.0
     },
     "11540": {
+        "id": 11540,
         "title": "",
         "instructor": "Frank, Natalie",
         "dept": [
@@ -14466,6 +15027,7 @@
         "credits": 1.0
     },
     "11541": {
+        "id": 11541,
         "title": "",
         "instructor": "DeFord, Daryl",
         "dept": [
@@ -14484,6 +15046,7 @@
         "credits": 1.0
     },
     "11547": {
+        "id": 11547,
         "title": "Adv Num Methods",
         "instructor": "Borum, Andy",
         "dept": [
@@ -14507,6 +15070,7 @@
         "credits": 1.0
     },
     "11548": {
+        "id": 11548,
         "title": "Real Analysis",
         "instructor": "Cameron, Jan",
         "dept": [
@@ -14530,6 +15094,7 @@
         "credits": 1.0
     },
     "11549": {
+        "id": 11549,
         "title": "Complex Analysis",
         "instructor": "Lotto, Benjamin",
         "dept": [
@@ -14558,6 +15123,7 @@
         "credits": 1.0
     },
     "11550": {
+        "id": 11550,
         "title": "Nonlinear Diff Eq & Appl",
         "instructor": "Borum, Andy",
         "dept": [
@@ -14581,6 +15147,7 @@
         "credits": 1.0
     },
     "11552": {
+        "id": 11552,
         "title": "Topology",
         "instructor": "Hyde, Trevor",
         "dept": [
@@ -14604,6 +15171,7 @@
         "credits": 1.0
     },
     "11554": {
+        "id": 11554,
         "title": "Statistical Inference",
         "instructor": "Lawson, Jericho",
         "dept": [
@@ -14627,6 +15195,7 @@
         "credits": 1.0
     },
     "11557": {
+        "id": 11557,
         "title": "Modern Algebra I",
         "instructor": "Lowrance, Adam",
         "dept": [
@@ -14650,6 +15219,7 @@
         "credits": 1.0
     },
     "11562": {
+        "id": 11562,
         "title": "Approaches to Media Studies",
         "instructor": "Andrews, John",
         "dept": [
@@ -14685,6 +15255,7 @@
         "credits": 1.0
     },
     "11563": {
+        "id": 11563,
         "title": "",
         "instructor": "Andrews, John",
         "dept": [
@@ -14708,6 +15279,7 @@
         "credits": 1.0
     },
     "11564": {
+        "id": 11564,
         "title": "Media Psychology",
         "instructor": "Greenwood, Dara",
         "dept": [
@@ -14732,6 +15304,7 @@
         "credits": 1.0
     },
     "11566": {
+        "id": 11566,
         "title": "",
         "instructor": "Cohen, Colleen",
         "dept": [
@@ -14752,6 +15325,7 @@
         "credits": 0.5
     },
     "13274": {
+        "id": 13274,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -14778,6 +15352,7 @@
         "credits": 0.5
     },
     "11569": {
+        "id": 11569,
         "title": "Video/Expanded Media 1",
         "instructor": "Hulsey, John",
         "dept": [
@@ -14802,6 +15377,7 @@
         "credits": 1.0
     },
     "11571": {
+        "id": 11571,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -14828,6 +15404,7 @@
         "credits": 0.5
     },
     "13414": {
+        "id": 13414,
         "title": "",
         "instructor": "Anatrone, Sole",
         "dept": [
@@ -14854,6 +15431,7 @@
         "credits": 1.0
     },
     "11573": {
+        "id": 11573,
         "title": "",
         "instructor": "Ford, Yance",
         "dept": [
@@ -14873,6 +15451,7 @@
         "credits": 1.0
     },
     "11574": {
+        "id": 11574,
         "title": "Exploratory Media Practices",
         "instructor": "Olwoch, Patricia",
         "dept": [
@@ -14896,6 +15475,7 @@
         "credits": 1.0
     },
     "11576": {
+        "id": 11576,
         "title": "",
         "instructor": "Model, Katherine",
         "dept": [
@@ -14915,6 +15495,7 @@
         "credits": 1.0
     },
     "11577": {
+        "id": 11577,
         "title": "Media Theory",
         "instructor": "Andrews, John",
         "dept": [
@@ -14938,6 +15519,7 @@
         "credits": 1.0
     },
     "13320": {
+        "id": 13320,
         "title": "Gender in Popular Media",
         "instructor": "Brancky, Anne",
         "dept": [
@@ -14962,6 +15544,7 @@
         "credits": 1.0
     },
     "13416": {
+        "id": 13416,
         "title": "Hello Dear Enemy",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -14989,6 +15572,7 @@
         "credits": 1.0
     },
     "13440": {
+        "id": 13440,
         "title": "",
         "instructor": "Schreiber, Elliott",
         "dept": [
@@ -15014,6 +15598,7 @@
         "credits": 1.0
     },
     "13465": {
+        "id": 13465,
         "title": "",
         "instructor": "Model, Katherine",
         "dept": [
@@ -15043,6 +15628,7 @@
         "credits": 1.0
     },
     "11597": {
+        "id": 11597,
         "title": "",
         "instructor": "Hulsey, John",
         "dept": [
@@ -15067,6 +15653,7 @@
         "credits": 1.0
     },
     "13364": {
+        "id": 13364,
         "title": "Culture,Commerce,Public Sphere",
         "instructor": "Hoynes, William",
         "dept": [
@@ -15086,6 +15673,7 @@
         "credits": 1.0
     },
     "11601": {
+        "id": 11601,
         "title": "",
         "instructor": "Du, Wenwei",
         "dept": [
@@ -15106,6 +15694,7 @@
         "credits": 1.0
     },
     "11608": {
+        "id": 11608,
         "title": "",
         "instructor": "Bisaha, Nancy",
         "dept": [
@@ -15131,6 +15720,7 @@
         "credits": 1.0
     },
     "11659": {
+        "id": 11659,
         "title": "Fundamentals of Music",
         "instructor": "Ilic, Marija",
         "dept": [
@@ -15154,6 +15744,7 @@
         "credits": 1.0
     },
     "11660": {
+        "id": 11660,
         "title": "Music Theory II",
         "instructor": "Selin, Hannah",
         "dept": [
@@ -15189,6 +15780,7 @@
         "credits": 1.0
     },
     "11661": {
+        "id": 11661,
         "title": "",
         "instructor": "Jordon-Conlin, Tamyka",
         "dept": [
@@ -15212,6 +15804,7 @@
         "credits": 1.0
     },
     "11663": {
+        "id": 11663,
         "title": "",
         "instructor": "Minter, Drew",
         "dept": [
@@ -15236,6 +15829,7 @@
         "credits": 0.5
     },
     "11676": {
+        "id": 11676,
         "title": "Orchestra",
         "instructor": "Navega, Eduardo",
         "dept": [
@@ -15254,6 +15848,7 @@
         "credits": 0.5
     },
     "11679": {
+        "id": 11679,
         "title": "Chamber Singers",
         "instructor": "Minter, Drew",
         "dept": [
@@ -15277,6 +15872,7 @@
         "credits": 0.5
     },
     "11713": {
+        "id": 11713,
         "title": "",
         "instructor": "Jordon-Conlin, Tamyka",
         "dept": [
@@ -15301,6 +15897,7 @@
         "credits": 1.0
     },
     "11717": {
+        "id": 11717,
         "title": "Musicianship Skills II",
         "instructor": "Navega, Eduardo",
         "dept": [
@@ -15324,6 +15921,7 @@
         "credits": 0.5
     },
     "11720": {
+        "id": 11720,
         "title": "Counterpoint",
         "instructor": "Hankers, Alan",
         "dept": [
@@ -15342,6 +15940,7 @@
         "credits": 1.0
     },
     "11722": {
+        "id": 11722,
         "title": "Composition II",
         "instructor": "Hankers, Alan",
         "dept": [
@@ -15365,6 +15964,7 @@
         "credits": 1.0
     },
     "11724": {
+        "id": 11724,
         "title": "Music Production",
         "instructor": "Hankers, Alan",
         "dept": [
@@ -15388,6 +15988,7 @@
         "credits": 1.0
     },
     "11735": {
+        "id": 11735,
         "title": "Music and Ideas II",
         "instructor": "Libin, Kathryn",
         "dept": [
@@ -15416,6 +16017,7 @@
         "credits": 1.0
     },
     "11777": {
+        "id": 11777,
         "title": "Composer in Focus",
         "instructor": "Jordon-Conlin, Tamyka",
         "dept": [
@@ -15434,6 +16036,7 @@
         "credits": 1.0
     },
     "11845": {
+        "id": 11845,
         "title": "Intro:Neuroscience & Behavior",
         "instructor": "Jackvony, Stephanie",
         "dept": [
@@ -15457,6 +16060,7 @@
         "credits": 1.0
     },
     "11846": {
+        "id": 11846,
         "title": "Rsch Meth Learning & Behavior",
         "instructor": "Holloway, Kevin",
         "dept": [
@@ -15493,6 +16097,7 @@
         "credits": 1.0
     },
     "11847": {
+        "id": 11847,
         "title": "",
         "instructor": "Holloway, Kevin",
         "dept": [
@@ -15517,6 +16122,7 @@
         "credits": 1.0
     },
     "11848": {
+        "id": 11848,
         "title": "Prin Physiological Psychology",
         "instructor": "Zupan, Bojana",
         "dept": [
@@ -15541,6 +16147,7 @@
         "credits": 1.0
     },
     "11849": {
+        "id": 11849,
         "title": "Rsch Meth Physiological Psych",
         "instructor": "Newman, Lori",
         "dept": [
@@ -15577,6 +16184,7 @@
         "credits": 1.0
     },
     "11850": {
+        "id": 11850,
         "title": "",
         "instructor": "Newman, Lori",
         "dept": [
@@ -15601,6 +16209,7 @@
         "credits": 1.0
     },
     "11855": {
+        "id": 11855,
         "title": "Sem Neuroscience and Behavior",
         "instructor": "Bergstrom, Hadley",
         "dept": [
@@ -15619,6 +16228,7 @@
         "credits": 1.0
     },
     "11867": {
+        "id": 11867,
         "title": "Foundations of Wellness",
         "instructor": "McCowan, James",
         "dept": [
@@ -15642,6 +16252,7 @@
         "credits": 0.5
     },
     "11868": {
+        "id": 11868,
         "title": "Weight Training",
         "instructor": "Hood, Jonathan",
         "dept": [
@@ -15665,6 +16276,7 @@
         "credits": 0.5
     },
     "11870": {
+        "id": 11870,
         "title": "Bowling",
         "instructor": "Wells, Peter",
         "dept": [
@@ -15688,6 +16300,7 @@
         "credits": 0.5
     },
     "11872": {
+        "id": 11872,
         "title": "Beginning Golf I",
         "instructor": "Monaco, Lisa",
         "dept": [
@@ -15735,6 +16348,7 @@
         "credits": 0.5
     },
     "11873": {
+        "id": 11873,
         "title": "",
         "instructor": "Monaco, Lisa",
         "dept": [
@@ -15758,6 +16372,7 @@
         "credits": 0.5
     },
     "11874": {
+        "id": 11874,
         "title": "",
         "instructor": "Hood, Jonathan",
         "dept": [
@@ -15781,6 +16396,7 @@
         "credits": 0.5
     },
     "11875": {
+        "id": 11875,
         "title": "Beginning Golf II",
         "instructor": "Monaco, Lisa",
         "dept": [
@@ -15828,6 +16444,7 @@
         "credits": 0.5
     },
     "11876": {
+        "id": 11876,
         "title": "",
         "instructor": "Monaco, Lisa",
         "dept": [
@@ -15851,6 +16468,7 @@
         "credits": 0.5
     },
     "11877": {
+        "id": 11877,
         "title": "",
         "instructor": "Hood, Jonathan",
         "dept": [
@@ -15874,6 +16492,7 @@
         "credits": 0.5
     },
     "11878": {
+        "id": 11878,
         "title": "Beginning Badminton",
         "instructor": "Patrick, Nku",
         "dept": [
@@ -15897,6 +16516,7 @@
         "credits": 0.5
     },
     "11881": {
+        "id": 11881,
         "title": "Fencing Fundamentals",
         "instructor": "Gillman, Bruce",
         "dept": [
@@ -15925,6 +16545,7 @@
         "credits": 0.5
     },
     "11882": {
+        "id": 11882,
         "title": "Intermediate Fencing",
         "instructor": "Gillman, Bruce",
         "dept": [
@@ -15953,6 +16574,7 @@
         "credits": 0.5
     },
     "11884": {
+        "id": 11884,
         "title": "Beginning Swimming II",
         "instructor": "Brown, Anthony",
         "dept": [
@@ -15976,6 +16598,7 @@
         "credits": 0.5
     },
     "11885": {
+        "id": 11885,
         "title": "Fundamental/Conditioning",
         "instructor": "McDermott, Tina",
         "dept": [
@@ -16011,6 +16634,7 @@
         "credits": 0.5
     },
     "11886": {
+        "id": 11886,
         "title": "",
         "instructor": "Mee, Ryan",
         "dept": [
@@ -16034,6 +16658,7 @@
         "credits": 0.5
     },
     "11888": {
+        "id": 11888,
         "title": "Beginning Squash I",
         "instructor": "Patrick, Nku",
         "dept": [
@@ -16057,6 +16682,7 @@
         "credits": 0.5
     },
     "11891": {
+        "id": 11891,
         "title": "Beginning Squash II",
         "instructor": "Patrick, Nku",
         "dept": [
@@ -16080,6 +16706,7 @@
         "credits": 0.5
     },
     "11894": {
+        "id": 11894,
         "title": "Beginning Tennis",
         "instructor": "Perry, Martin",
         "dept": [
@@ -16103,6 +16730,7 @@
         "credits": 0.5
     },
     "11899": {
+        "id": 11899,
         "title": "Intermediate Swimming I",
         "instructor": "Prater-Lee, Lisl",
         "dept": [
@@ -16126,6 +16754,7 @@
         "credits": 0.5
     },
     "11901": {
+        "id": 11901,
         "title": "Intermediate Swimming II",
         "instructor": "Prater-Lee, Lisl",
         "dept": [
@@ -16149,6 +16778,7 @@
         "credits": 0.5
     },
     "11931": {
+        "id": 11931,
         "title": "History/Western Phil:Ancient",
         "instructor": "Cullen, Conor",
         "dept": [
@@ -16172,6 +16802,7 @@
         "credits": 1.0
     },
     "11932": {
+        "id": 11932,
         "title": "History/Western Phil:Modern",
         "instructor": "Nemli, Osman",
         "dept": [
@@ -16195,6 +16826,7 @@
         "credits": 1.0
     },
     "11935": {
+        "id": 11935,
         "title": "Hist of Western Phil: Medieval",
         "instructor": "Raymond, Christopher",
         "dept": [
@@ -16219,6 +16851,7 @@
         "credits": 1.0
     },
     "11936": {
+        "id": 11936,
         "title": "Life and Death",
         "instructor": "Cullen, Conor",
         "dept": [
@@ -16254,6 +16887,7 @@
         "credits": 1.0
     },
     "11937": {
+        "id": 11937,
         "title": "",
         "instructor": "Cullen, Conor",
         "dept": [
@@ -16277,6 +16911,7 @@
         "credits": 1.0
     },
     "11939": {
+        "id": 11939,
         "title": "Masculinity & Its Discontents",
         "instructor": "Parsons, Graham",
         "dept": [
@@ -16300,6 +16935,7 @@
         "credits": 1.0
     },
     "11944": {
+        "id": 11944,
         "title": "Logic",
         "instructor": "Kelly, Jamie",
         "dept": [
@@ -16328,6 +16964,7 @@
         "credits": 1.0
     },
     "13469": {
+        "id": 13469,
         "title": "ADHD and Philosophy",
         "instructor": "Ortiz-Hinojosa, Sofia",
         "dept": [
@@ -16351,6 +16988,7 @@
         "credits": 1.0
     },
     "11947": {
+        "id": 11947,
         "title": "Neo-Confucianism/Buddhism",
         "instructor": "Van Norden, Bryan",
         "dept": [
@@ -16374,6 +17012,7 @@
         "credits": 1.0
     },
     "13404": {
+        "id": 13404,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -16400,6 +17039,7 @@
         "credits": 0.5
     },
     "11953": {
+        "id": 11953,
         "title": "Epistemology",
         "instructor": "Ortiz-Hinojosa, Sofia",
         "dept": [
@@ -16423,6 +17063,7 @@
         "credits": 1.0
     },
     "11954": {
+        "id": 11954,
         "title": "Ethics",
         "instructor": "Parsons, Graham",
         "dept": [
@@ -16446,6 +17087,7 @@
         "credits": 1.0
     },
     "12660": {
+        "id": 12660,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -16472,6 +17114,7 @@
         "credits": 0.5
     },
     "11957": {
+        "id": 11957,
         "title": "Philosophy of Art & Aesthetics",
         "instructor": "Nemli, Osman",
         "dept": [
@@ -16495,6 +17138,7 @@
         "credits": 1.0
     },
     "12661": {
+        "id": 12661,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -16520,6 +17164,7 @@
         "credits": 0.5
     },
     "13365": {
+        "id": 13365,
         "title": "Born This Way",
         "instructor": "Pendoley, Kathryn",
         "dept": [
@@ -16544,6 +17189,7 @@
         "credits": 1.0
     },
     "11969": {
+        "id": 11969,
         "title": "Minds, Rules, and Mischief",
         "instructor": "Pendoley, Kathryn",
         "dept": [
@@ -16562,6 +17208,7 @@
         "credits": 1.0
     },
     "11974": {
+        "id": 11974,
         "title": "Sem in Continental Philosophy",
         "instructor": "Nemli, Osman",
         "dept": [
@@ -16580,6 +17227,7 @@
         "credits": 1.0
     },
     "11975": {
+        "id": 11975,
         "title": "Modrnsm, Postmod, Hermeneutics",
         "instructor": "Van Norden, Bryan",
         "dept": [
@@ -16598,6 +17246,7 @@
         "credits": 1.0
     },
     "11976": {
+        "id": 11976,
         "title": "",
         "instructor": "Raymond, Christopher",
         "dept": [
@@ -16616,6 +17265,7 @@
         "credits": 0.5
     },
     "11979": {
+        "id": 11979,
         "title": "Reading Marx",
         "instructor": "Kelly, Jamie",
         "dept": [
@@ -16634,6 +17284,7 @@
         "credits": 1.0
     },
     "11983": {
+        "id": 11983,
         "title": "Introduction to Physics II/Lab",
         "instructor": "Rishell, David",
         "dept": [
@@ -16679,6 +17330,7 @@
         "credits": 1.0
     },
     "11984": {
+        "id": 11984,
         "title": "",
         "instructor": "Rishell, David",
         "dept": [
@@ -16707,6 +17359,7 @@
         "credits": 1.0
     },
     "11988": {
+        "id": 11988,
         "title": "Fundamentals of Physics II/Lab",
         "instructor": "Rishell, David",
         "dept": [
@@ -16786,6 +17439,7 @@
         "credits": 1.0
     },
     "11989": {
+        "id": 11989,
         "title": "",
         "instructor": "Rishell, David",
         "dept": [
@@ -16814,6 +17468,7 @@
         "credits": 1.0
     },
     "11990": {
+        "id": 11990,
         "title": "",
         "instructor": "Rishell, David",
         "dept": [
@@ -16842,6 +17497,7 @@
         "credits": 1.0
     },
     "11991": {
+        "id": 11991,
         "title": "",
         "instructor": "Rishell, David",
         "dept": [
@@ -16870,6 +17526,7 @@
         "credits": 1.0
     },
     "12000": {
+        "id": 12000,
         "title": "Classical Mechanics",
         "instructor": "Nisak, Azmain",
         "dept": [
@@ -16905,6 +17562,7 @@
         "credits": 1.0
     },
     "12001": {
+        "id": 12001,
         "title": "",
         "instructor": "Nisak, Azmain",
         "dept": [
@@ -16928,6 +17586,7 @@
         "credits": 1.0
     },
     "12003": {
+        "id": 12003,
         "title": "Intro Stat Mech Thermody",
         "instructor": "Alvarado, Carlos",
         "dept": [
@@ -16951,6 +17610,7 @@
         "credits": 1.0
     },
     "13427": {
+        "id": 13427,
         "title": "Advanced Experimental Physics",
         "instructor": "Daly, Brian",
         "dept": [
@@ -16974,6 +17634,7 @@
         "credits": 1.0
     },
     "12019": {
+        "id": 12019,
         "title": "Advanced Topics in Physics",
         "instructor": "Weck, Peter",
         "dept": [
@@ -16997,6 +17658,7 @@
         "credits": 1.0
     },
     "12021": {
+        "id": 12021,
         "title": "American Politics",
         "instructor": "Fuerderer, Maxwell",
         "dept": [
@@ -17032,6 +17694,7 @@
         "credits": 1.0
     },
     "12022": {
+        "id": 12022,
         "title": "",
         "instructor": "Fuerderer, Maxwell",
         "dept": [
@@ -17055,6 +17718,7 @@
         "credits": 1.0
     },
     "12028": {
+        "id": 12028,
         "title": "Comparative Politics",
         "instructor": "Opondo, Samson",
         "dept": [
@@ -17078,6 +17742,7 @@
         "credits": 1.0
     },
     "12032": {
+        "id": 12032,
         "title": "International Politics",
         "instructor": "Kodiveri, Arpitha",
         "dept": [
@@ -17101,6 +17766,7 @@
         "credits": 1.0
     },
     "12037": {
+        "id": 12037,
         "title": "Political Theory",
         "instructor": "Sagan, Claire",
         "dept": [
@@ -17124,6 +17790,7 @@
         "credits": 1.0
     },
     "12041": {
+        "id": 12041,
         "title": "Military and American Politics",
         "instructor": "Plotkin, Sidney",
         "dept": [
@@ -17147,6 +17814,7 @@
         "credits": 1.0
     },
     "12705": {
+        "id": 12705,
         "title": "Civil Rgts&Civil Libs in US",
         "instructor": "Fuerderer, Maxwell",
         "dept": [
@@ -17170,6 +17838,7 @@
         "credits": 1.0
     },
     "12044": {
+        "id": 12044,
         "title": "American Presidency",
         "instructor": "Born, Richard",
         "dept": [
@@ -17193,6 +17862,7 @@
         "credits": 1.0
     },
     "12049": {
+        "id": 12049,
         "title": "Polit/Part/Pub Opinion",
         "instructor": "Born, Richard",
         "dept": [
@@ -17216,6 +17886,7 @@
         "credits": 1.0
     },
     "13442": {
+        "id": 13442,
         "title": "The Politicl Econy of Pok",
         "instructor": "Hite, Katherine",
         "dept": [
@@ -17240,6 +17911,7 @@
         "credits": 1.0
     },
     "12664": {
+        "id": 12664,
         "title": "",
         "instructor": "Opondo, Samson",
         "dept": [
@@ -17265,6 +17937,7 @@
         "credits": 1.0
     },
     "12069": {
+        "id": 12069,
         "title": "US Foreign Policy",
         "instructor": "Van Nuys, Maya",
         "dept": [
@@ -17288,6 +17961,7 @@
         "credits": 1.0
     },
     "12077": {
+        "id": 12077,
         "title": "Poetic Attunement",
         "instructor": "Davison, Andrew",
         "dept": [
@@ -17311,6 +17985,7 @@
         "credits": 1.0
     },
     "13366": {
+        "id": 13366,
         "title": "Temprty,Ecology,&Technoscience",
         "instructor": "Sagan, Claire",
         "dept": [
@@ -17335,6 +18010,7 @@
         "credits": 1.0
     },
     "13454": {
+        "id": 13454,
         "title": "Race & Racism in IR",
         "instructor": "Van Nuys, Maya",
         "dept": [
@@ -17358,6 +18034,7 @@
         "credits": 1.0
     },
     "13462": {
+        "id": 13462,
         "title": "Power and Conflict",
         "instructor": "Grove, Chris",
         "dept": [
@@ -17381,6 +18058,7 @@
         "credits": 1.0
     },
     "12121": {
+        "id": 12121,
         "title": "Seminar on Democracy & Power",
         "instructor": "Plotkin, Sidney",
         "dept": [
@@ -17399,6 +18077,7 @@
         "credits": 1.0
     },
     "13461": {
+        "id": 13461,
         "title": "",
         "instructor": "Su, Fubing",
         "dept": [
@@ -17418,6 +18097,7 @@
         "credits": 1.0
     },
     "12128": {
+        "id": 12128,
         "title": "Reparations, Justice, Environ.",
         "instructor": "Kodiveri, Arpitha",
         "dept": [
@@ -17436,6 +18116,7 @@
         "credits": 1.0
     },
     "13367": {
+        "id": 13367,
         "title": "Sem in Poli Thery",
         "instructor": "Davison, Andrew",
         "dept": [
@@ -17454,6 +18135,7 @@
         "credits": 1.0
     },
     "13422": {
+        "id": 13422,
         "title": "Strategic Thinkng Global Healt",
         "instructor": "Bradley, Elizabeth",
         "dept": [
@@ -17473,6 +18155,7 @@
         "credits": 1.0
     },
     "13455": {
+        "id": 13455,
         "title": "Self-Determination & Int.",
         "instructor": "Grove, Chris",
         "dept": [
@@ -17491,6 +18174,7 @@
         "credits": 1.0
     },
     "12138": {
+        "id": 12138,
         "title": "Intro to Psych Science",
         "instructor": "Small, Payton",
         "dept": [
@@ -17538,6 +18222,7 @@
         "credits": 1.0
     },
     "12139": {
+        "id": 12139,
         "title": "",
         "instructor": "de Leeuw, Nicholas",
         "dept": [
@@ -17561,6 +18246,7 @@
         "credits": 1.0
     },
     "12140": {
+        "id": 12140,
         "title": "",
         "instructor": "Gilman, Anne",
         "dept": [
@@ -17584,6 +18270,7 @@
         "credits": 1.0
     },
     "12148": {
+        "id": 12148,
         "title": "Neurodiversity",
         "instructor": "de Leeuw, Nicholas",
         "dept": [
@@ -17607,6 +18294,7 @@
         "credits": 1.0
     },
     "12149": {
+        "id": 12149,
         "title": "Statistics & Expermtl Design",
         "instructor": "Clifton, Allan",
         "dept": [
@@ -17654,6 +18342,7 @@
         "credits": 1.0
     },
     "12150": {
+        "id": 12150,
         "title": "",
         "instructor": "Peretz-Lange, Rebecca",
         "dept": [
@@ -17677,6 +18366,7 @@
         "credits": 1.0
     },
     "12151": {
+        "id": 12151,
         "title": "",
         "instructor": "Zupan, Bojana",
         "dept": [
@@ -17700,6 +18390,7 @@
         "credits": 1.0
     },
     "12153": {
+        "id": 12153,
         "title": "Principles Social Psychology",
         "instructor": "Greenwood, Dara",
         "dept": [
@@ -17723,6 +18414,7 @@
         "credits": 1.0
     },
     "12156": {
+        "id": 12156,
         "title": "",
         "instructor": "Greenwood, Dara",
         "dept": [
@@ -17747,6 +18439,7 @@
         "credits": 1.0
     },
     "12160": {
+        "id": 12160,
         "title": "Evolutionary Psychology",
         "instructor": "Gilman, Anne",
         "dept": [
@@ -17770,6 +18463,7 @@
         "credits": 1.0
     },
     "12161": {
+        "id": 12161,
         "title": "",
         "instructor": "Holloway, Kevin",
         "dept": [
@@ -17794,6 +18488,7 @@
         "credits": 1.0
     },
     "12162": {
+        "id": 12162,
         "title": "",
         "instructor": "Holloway, Kevin",
         "dept": [
@@ -17818,6 +18513,7 @@
         "credits": 1.0
     },
     "12163": {
+        "id": 12163,
         "title": "Principles of Development",
         "instructor": "Palmer, Carolyn",
         "dept": [
@@ -17853,6 +18549,7 @@
         "credits": 1.0
     },
     "12164": {
+        "id": 12164,
         "title": "",
         "instructor": "Zeifman, Debra",
         "dept": [
@@ -17876,6 +18573,7 @@
         "credits": 1.0
     },
     "12167": {
+        "id": 12167,
         "title": "",
         "instructor": "Zupan, Bojana",
         "dept": [
@@ -17900,6 +18598,7 @@
         "credits": 1.0
     },
     "12168": {
+        "id": 12168,
         "title": "Topics Physiological Psych",
         "instructor": "Baird, Abigail",
         "dept": [
@@ -17923,6 +18622,7 @@
         "credits": 1.0
     },
     "12169": {
+        "id": 12169,
         "title": "",
         "instructor": "Newman, Lori",
         "dept": [
@@ -17947,6 +18647,7 @@
         "credits": 1.0
     },
     "12170": {
+        "id": 12170,
         "title": "",
         "instructor": "Newman, Lori",
         "dept": [
@@ -17971,6 +18672,7 @@
         "credits": 1.0
     },
     "12174": {
+        "id": 12174,
         "title": "Princ Clin Psych/Psychopathlgy",
         "instructor": "Kim, Thomas",
         "dept": [
@@ -18006,6 +18708,7 @@
         "credits": 1.0
     },
     "12175": {
+        "id": 12175,
         "title": "",
         "instructor": "Kim, Thomas",
         "dept": [
@@ -18029,6 +18732,7 @@
         "credits": 1.0
     },
     "12176": {
+        "id": 12176,
         "title": "Rsrch Meth/Clin Psyc&Psychopat",
         "instructor": "Morrow, Jannay",
         "dept": [
@@ -18052,6 +18756,7 @@
         "credits": 1.0
     },
     "12177": {
+        "id": 12177,
         "title": "Avoidant Personality Disorder",
         "instructor": "Morrow, Jannay",
         "dept": [
@@ -18070,6 +18775,7 @@
         "credits": 0.5
     },
     "13368": {
+        "id": 13368,
         "title": "",
         "instructor": "Pendoley, Kathryn",
         "dept": [
@@ -18094,6 +18800,7 @@
         "credits": 1.0
     },
     "12183": {
+        "id": 12183,
         "title": "Seminar Social Psychology",
         "instructor": "Small, Payton",
         "dept": [
@@ -18112,6 +18819,7 @@
         "credits": 1.0
     },
     "12185": {
+        "id": 12185,
         "title": "Sem Animal Learning & Behavior",
         "instructor": "Gilman, Anne",
         "dept": [
@@ -18130,6 +18838,7 @@
         "credits": 1.0
     },
     "12187": {
+        "id": 12187,
         "title": "Sem Developmental Psychology",
         "instructor": "Zeifman, Debra",
         "dept": [
@@ -18148,6 +18857,7 @@
         "credits": 1.0
     },
     "12194": {
+        "id": 12194,
         "title": "Advanced Topical Applications",
         "instructor": "Palmer, Carolyn",
         "dept": [
@@ -18166,6 +18876,7 @@
         "credits": 1.0
     },
     "13444": {
+        "id": 13444,
         "title": "Sem: Psychopaths: Born or made",
         "instructor": "Baird, Abigail",
         "dept": [
@@ -18184,6 +18895,7 @@
         "credits": 1.0
     },
     "13445": {
+        "id": 13445,
         "title": "",
         "instructor": "Kahn, Jonathon",
         "dept": [
@@ -18208,6 +18920,7 @@
         "credits": 1.0
     },
     "13369": {
+        "id": 13369,
         "title": "",
         "instructor": "Epstein, Marc",
         "dept": [
@@ -18232,6 +18945,7 @@
         "credits": 1.0
     },
     "13370": {
+        "id": 13370,
         "title": "Religion and Sports",
         "instructor": "Yoder, Klaus",
         "dept": [
@@ -18255,6 +18969,7 @@
         "credits": 1.0
     },
     "12219": {
+        "id": 12219,
         "title": "",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -18274,6 +18989,7 @@
         "credits": 0.5
     },
     "12221": {
+        "id": 12221,
         "title": "",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -18298,6 +19014,7 @@
         "credits": 1.0
     },
     "12228": {
+        "id": 12228,
         "title": "",
         "instructor": "Hawley, Nell",
         "dept": [
@@ -18322,6 +19039,7 @@
         "credits": 1.0
     },
     "12230": {
+        "id": 12230,
         "title": "Regarding Religion",
         "instructor": "Kahn, Jonathon",
         "dept": [
@@ -18345,6 +19063,7 @@
         "credits": 1.0
     },
     "12232": {
+        "id": 12232,
         "title": "Religion/Revolution/Reaction",
         "instructor": "Yoder, Klaus",
         "dept": [
@@ -18368,6 +19087,7 @@
         "credits": 1.0
     },
     "12237": {
+        "id": 12237,
         "title": "",
         "instructor": "Veto, Agnes",
         "dept": [
@@ -18392,6 +19112,7 @@
         "credits": 1.0
     },
     "12239": {
+        "id": 12239,
         "title": "",
         "instructor": "Veto, Agnes",
         "dept": [
@@ -18416,6 +19137,7 @@
         "credits": 1.0
     },
     "12244": {
+        "id": 12244,
         "title": "Controversies in Sci,Tech,Reli",
         "instructor": "White, Christopher",
         "dept": [
@@ -18440,6 +19162,7 @@
         "credits": 1.0
     },
     "13371": {
+        "id": 13371,
         "title": "",
         "instructor": "Wesselhoeft, Kirsten",
         "dept": [
@@ -18465,6 +19188,7 @@
         "credits": 1.0
     },
     "12245": {
+        "id": 12245,
         "title": "",
         "instructor": "Hawley, Nell",
         "dept": [
@@ -18490,6 +19214,7 @@
         "credits": 1.0
     },
     "12259": {
+        "id": 12259,
         "title": "",
         "instructor": "Walsh, Michael",
         "dept": [
@@ -18509,6 +19234,7 @@
         "credits": 1.0
     },
     "13372": {
+        "id": 13372,
         "title": "Radical Religion on Right/Left",
         "instructor": "Yoder, Klaus",
         "dept": [
@@ -18527,6 +19253,7 @@
         "credits": 1.0
     },
     "12265": {
+        "id": 12265,
         "title": "Elementary Russian",
         "instructor": "Arndt III, Charles",
         "dept": [
@@ -18560,6 +19287,7 @@
         "credits": 1.0
     },
     "12267": {
+        "id": 12267,
         "title": "Intensive Introductory Russian",
         "instructor": "Garrity, Natalia",
         "dept": [
@@ -18598,6 +19326,7 @@
         "credits": 2.0
     },
     "12269": {
+        "id": 12269,
         "title": "New Waves in Film (in Engl)",
         "instructor": "Firtich, Nikolai",
         "dept": [
@@ -18621,6 +19350,7 @@
         "credits": 1.0
     },
     "12271": {
+        "id": 12271,
         "title": "Dostoevsky&Psychology(in Engl)",
         "instructor": "Arndt III, Charles",
         "dept": [
@@ -18644,6 +19374,7 @@
         "credits": 1.0
     },
     "12272": {
+        "id": 12272,
         "title": "",
         "instructor": "Ungurianu, Dan",
         "dept": [
@@ -18668,6 +19399,7 @@
         "credits": 1.0
     },
     "12273": {
+        "id": 12273,
         "title": "The Russian Modernists(in Eng)",
         "instructor": "Tcherkassova, Farida",
         "dept": [
@@ -18691,6 +19423,7 @@
         "credits": 1.0
     },
     "12275": {
+        "id": 12275,
         "title": "Cinema/A. Tarkovsky (in Eng)",
         "instructor": "Ungurianu, Dan",
         "dept": [
@@ -18714,6 +19447,7 @@
         "credits": 0.5
     },
     "12277": {
+        "id": 12277,
         "title": "Cinema/S. Eisenstein (in Eng)",
         "instructor": "Ungurianu, Dan",
         "dept": [
@@ -18737,6 +19471,7 @@
         "credits": 0.5
     },
     "12286": {
+        "id": 12286,
         "title": "Intermediate Russian",
         "instructor": "Tcherkassova, Farida",
         "dept": [
@@ -18765,6 +19500,7 @@
         "credits": 1.0
     },
     "12287": {
+        "id": 12287,
         "title": "6 Masterpieces:Exploring (Eng)",
         "instructor": "Firtich, Nikolai",
         "dept": [
@@ -18783,6 +19519,7 @@
         "credits": 0.5
     },
     "12288": {
+        "id": 12288,
         "title": "",
         "instructor": "Tcherkassova, Farida",
         "dept": [
@@ -18806,6 +19543,7 @@
         "credits": 1.0
     },
     "12294": {
+        "id": 12294,
         "title": "Advanced Russian",
         "instructor": "Ungurianu, Dan",
         "dept": [
@@ -18829,6 +19567,7 @@
         "credits": 1.0
     },
     "12296": {
+        "id": 12296,
         "title": "Russian Popular Music/Rock",
         "instructor": "Firtich, Nikolai",
         "dept": [
@@ -18852,6 +19591,7 @@
         "credits": 1.0
     },
     "12303": {
+        "id": 12303,
         "title": "Intro Soci:Poverty, Inequality",
         "instructor": "Andrade, Stephane",
         "dept": [
@@ -18887,6 +19627,7 @@
         "credits": 1.0
     },
     "12304": {
+        "id": 12304,
         "title": "",
         "instructor": "Andrade, Stephane",
         "dept": [
@@ -18910,6 +19651,7 @@
         "credits": 1.0
     },
     "12305": {
+        "id": 12305,
         "title": "Intro Soci:Privilege, Power",
         "instructor": "Tan, Catherine",
         "dept": [
@@ -18933,6 +19675,7 @@
         "credits": 1.0
     },
     "12306": {
+        "id": 12306,
         "title": "Global & Transnational Pers",
         "instructor": "Moon, Seungsook",
         "dept": [
@@ -18956,6 +19699,7 @@
         "credits": 1.0
     },
     "13383": {
+        "id": 13383,
         "title": "Rural Sociology",
         "instructor": "Nevarez, Leonard",
         "dept": [
@@ -18980,6 +19724,7 @@
         "credits": 1.0
     },
     "13379": {
+        "id": 13379,
         "title": "Don't Read This Book",
         "instructor": "Harriford, Diane",
         "dept": [
@@ -19003,6 +19748,7 @@
         "credits": 1.0
     },
     "12311": {
+        "id": 12311,
         "title": "",
         "instructor": "Carruyo, Light",
         "dept": [
@@ -19028,6 +19774,7 @@
         "credits": 1.0
     },
     "12314": {
+        "id": 12314,
         "title": "",
         "instructor": "Harriford, Diane",
         "dept": [
@@ -19052,6 +19799,7 @@
         "credits": 1.0
     },
     "12315": {
+        "id": 12315,
         "title": "",
         "instructor": "Rueda, Erendira",
         "dept": [
@@ -19076,6 +19824,7 @@
         "credits": 1.0
     },
     "12746": {
+        "id": 12746,
         "title": "Data and Society",
         "instructor": "Coplin, Abigail",
         "dept": [
@@ -19100,6 +19849,7 @@
         "credits": 1.0
     },
     "12320": {
+        "id": 12320,
         "title": "",
         "instructor": "Tan, Catherine",
         "dept": [
@@ -19125,6 +19875,7 @@
         "credits": 1.0
     },
     "12322": {
+        "id": 12322,
         "title": "Research Methods",
         "instructor": "Coplin, Abigail",
         "dept": [
@@ -19148,6 +19899,7 @@
         "credits": 1.0
     },
     "13382": {
+        "id": 13382,
         "title": "Visualizing Feminist Sociology",
         "instructor": "Carruyo, Light",
         "dept": [
@@ -19166,6 +19918,7 @@
         "credits": 1.0
     },
     "13380": {
+        "id": 13380,
         "title": "",
         "instructor": "Batur, Pinar",
         "dept": [
@@ -19185,6 +19938,7 @@
         "credits": 1.0
     },
     "13381": {
+        "id": 13381,
         "title": "",
         "instructor": "Hoynes, William",
         "dept": [
@@ -19204,6 +19958,7 @@
         "credits": 1.0
     },
     "12360": {
+        "id": 12360,
         "title": "Emercency Medic Training",
         "instructor": "Kohler, Kelly",
         "dept": [
@@ -19227,6 +19982,7 @@
         "credits": 0.5
     },
     "13376": {
+        "id": 13376,
         "title": "",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -19253,6 +20009,7 @@
         "credits": 1.0
     },
     "12365": {
+        "id": 12365,
         "title": "",
         "instructor": "Bisaha, Nancy",
         "dept": [
@@ -19278,6 +20035,7 @@
         "credits": 1.0
     },
     "13374": {
+        "id": 13374,
         "title": "Digital Lives",
         "instructor": "Singh, Anubha",
         "dept": [
@@ -19301,6 +20059,7 @@
         "credits": 1.0
     },
     "12670": {
+        "id": 12670,
         "title": "",
         "instructor": "Borradori, Giovanna",
         "dept": [
@@ -19327,6 +20086,7 @@
         "credits": 0.5
     },
     "12368": {
+        "id": 12368,
         "title": "",
         "instructor": "Coplin, Abigail",
         "dept": [
@@ -19351,6 +20111,7 @@
         "credits": 1.0
     },
     "13377": {
+        "id": 13377,
         "title": "",
         "instructor": "Shih, Ashanti",
         "dept": [
@@ -19376,6 +20137,7 @@
         "credits": 1.0
     },
     "12372": {
+        "id": 12372,
         "title": "",
         "instructor": "Gordon, Jonathan",
         "dept": [
@@ -19400,6 +20162,7 @@
         "credits": 1.0
     },
     "12374": {
+        "id": 12374,
         "title": "",
         "instructor": "Tan, Catherine",
         "dept": [
@@ -19425,6 +20188,7 @@
         "credits": 1.0
     },
     "12695": {
+        "id": 12695,
         "title": "",
         "instructor": "VanHorne, Christie",
         "dept": [
@@ -19449,6 +20213,7 @@
         "credits": 1.0
     },
     "12376": {
+        "id": 12376,
         "title": "",
         "instructor": "White, Christopher",
         "dept": [
@@ -19473,6 +20238,7 @@
         "credits": 1.0
     },
     "12377": {
+        "id": 12377,
         "title": "",
         "instructor": "Kennett, David",
         "dept": [
@@ -19498,6 +20264,7 @@
         "credits": 1.0
     },
     "12378": {
+        "id": 12378,
         "title": "",
         "instructor": "Kennett, David",
         "dept": [
@@ -19523,6 +20290,7 @@
         "credits": 1.0
     },
     "13378": {
+        "id": 13378,
         "title": "",
         "instructor": "Sagan, Claire",
         "dept": [
@@ -19547,6 +20315,7 @@
         "credits": 1.0
     },
     "12408": {
+        "id": 12408,
         "title": "Critical Issues Women's Health",
         "instructor": "VanHorne, Christie",
         "dept": [
@@ -19566,6 +20335,7 @@
         "credits": 1.0
     },
     "13375": {
+        "id": 13375,
         "title": "",
         "instructor": "Bradley, Elizabeth",
         "dept": [
@@ -19585,6 +20355,7 @@
         "credits": 1.0
     },
     "13472": {
+        "id": 13472,
         "title": "",
         "instructor": "Pokrywka, Nancy Jo",
         "dept": [
@@ -19609,6 +20380,7 @@
         "credits": 1.0
     },
     "12418": {
+        "id": 12418,
         "title": "Intro to Urban Studies",
         "instructor": "Koechlin, Timothy",
         "dept": [
@@ -19632,6 +20404,7 @@
         "credits": 1.0
     },
     "12420": {
+        "id": 12420,
         "title": "Urban Theory",
         "instructor": "Elrick, John",
         "dept": [
@@ -19655,6 +20428,7 @@
         "credits": 1.0
     },
     "13425": {
+        "id": 13425,
         "title": "",
         "instructor": "Nevarez, Leonard",
         "dept": [
@@ -19679,6 +20453,7 @@
         "credits": 1.0
     },
     "12422": {
+        "id": 12422,
         "title": "",
         "instructor": "Stein, Erica",
         "dept": [
@@ -19708,6 +20483,7 @@
         "credits": 1.0
     },
     "12678": {
+        "id": 12678,
         "title": "",
         "instructor": "Solovy, Anna Jayne",
         "dept": [
@@ -19732,6 +20508,7 @@
         "credits": 1.0
     },
     "12427": {
+        "id": 12427,
         "title": "",
         "instructor": "Ghosh, Kaushik",
         "dept": [
@@ -19756,6 +20533,7 @@
         "credits": 1.0
     },
     "13443": {
+        "id": 13443,
         "title": "",
         "instructor": "Hite, Katherine",
         "dept": [
@@ -19780,6 +20558,7 @@
         "credits": 1.0
     },
     "12432": {
+        "id": 12432,
         "title": "",
         "instructor": "Williams Brown, Kimberly",
         "dept": [
@@ -19805,6 +20584,7 @@
         "credits": 1.0
     },
     "12434": {
+        "id": 12434,
         "title": "",
         "instructor": "Opondo, Samson",
         "dept": [
@@ -19830,6 +20610,7 @@
         "credits": 1.0
     },
     "12438": {
+        "id": 12438,
         "title": "",
         "instructor": "Nesbit, Molly",
         "dept": [
@@ -19859,6 +20640,7 @@
         "credits": 1.0
     },
     "12439": {
+        "id": 12439,
         "title": "",
         "instructor": "Rowen, Jonah",
         "dept": [
@@ -19883,6 +20665,7 @@
         "credits": 1.0
     },
     "13384": {
+        "id": 13384,
         "title": "Architectural Design I",
         "instructor": "Armborst, Tobias",
         "dept": [
@@ -19907,6 +20690,7 @@
         "credits": 1.0
     },
     "12714": {
+        "id": 12714,
         "title": "",
         "instructor": "Elrick, John",
         "dept": [
@@ -19931,6 +20715,7 @@
         "credits": 1.0
     },
     "13458": {
+        "id": 13458,
         "title": "",
         "instructor": "Benson, Bailey",
         "dept": [
@@ -19956,6 +20741,7 @@
         "credits": 1.0
     },
     "12458": {
+        "id": 12458,
         "title": "",
         "instructor": "Hall, Gordon",
         "dept": [
@@ -19980,6 +20766,7 @@
         "credits": 1.0
     },
     "13385": {
+        "id": 13385,
         "title": "",
         "instructor": "Fields, Whitney",
         "dept": [
@@ -20000,6 +20787,7 @@
         "credits": 1.0
     },
     "12467": {
+        "id": 12467,
         "title": "",
         "instructor": "Armborst, Tobias",
         "dept": [
@@ -20024,6 +20812,7 @@
         "credits": 1.0
     },
     "13386": {
+        "id": 13386,
         "title": "",
         "instructor": "Rowen, Jonah",
         "dept": [
@@ -20043,6 +20832,7 @@
         "credits": 1.0
     },
     "12472": {
+        "id": 12472,
         "title": "Intro to WFQS",
         "instructor": "Bren, Paulina",
         "dept": [
@@ -20078,6 +20868,7 @@
         "credits": 1.0
     },
     "12473": {
+        "id": 12473,
         "title": "",
         "instructor": "Bren, Paulina",
         "dept": [
@@ -20101,6 +20892,7 @@
         "credits": 1.0
     },
     "13418": {
+        "id": 13418,
         "title": "",
         "instructor": "Perez-Pi?a, Hiram",
         "dept": [
@@ -20120,6 +20912,7 @@
         "credits": 0.5
     },
     "12475": {
+        "id": 12475,
         "title": "Critical Conversations in WFQS",
         "instructor": "Carter, Kristin",
         "dept": [
@@ -20143,6 +20936,7 @@
         "credits": 1.0
     },
     "13401": {
+        "id": 13401,
         "title": "",
         "instructor": "Carruyo, Light",
         "dept": [
@@ -20168,6 +20962,7 @@
         "credits": 1.0
     },
     "13419": {
+        "id": 13419,
         "title": "",
         "instructor": "Kane, Jean",
         "dept": [
@@ -20192,6 +20987,7 @@
         "credits": 1.0
     },
     "12478": {
+        "id": 12478,
         "title": "",
         "instructor": "Syedullah, Jasmine",
         "dept": [
@@ -20216,6 +21012,7 @@
         "credits": 1.0
     },
     "12483": {
+        "id": 12483,
         "title": "",
         "instructor": "Carter, Kristin",
         "dept": [
@@ -20240,6 +21037,7 @@
         "credits": 1.0
     },
     "12486": {
+        "id": 12486,
         "title": "",
         "instructor": "Moon, Seungsook",
         "dept": [
@@ -20265,6 +21063,7 @@
         "credits": 1.0
     },
     "13428": {
+        "id": 13428,
         "title": "",
         "instructor": "Shelnutt, Blevin",
         "dept": [
@@ -20290,6 +21089,7 @@
         "credits": 1.0
     },
     "12488": {
+        "id": 12488,
         "title": "",
         "instructor": "Brancky, Anne",
         "dept": [
@@ -20314,6 +21114,7 @@
         "credits": 1.0
     },
     "13417": {
+        "id": 13417,
         "title": "",
         "instructor": "Holland, Tracey",
         "dept": [
@@ -20341,6 +21142,7 @@
         "credits": 1.0
     },
     "12685": {
+        "id": 12685,
         "title": "",
         "instructor": "Hawley, Nell",
         "dept": [
@@ -20366,6 +21168,7 @@
         "credits": 1.0
     },
     "12497": {
+        "id": 12497,
         "title": "",
         "instructor": "VanHorne, Christie",
         "dept": [
@@ -20385,6 +21188,7 @@
         "credits": 1.0
     },
     "13318": {
+        "id": 13318,
         "title": "",
         "instructor": "Murdoch, Lydia",
         "dept": [
@@ -20405,6 +21209,7 @@
         "credits": 1.0
     },
     "12502": {
+        "id": 12502,
         "title": "",
         "instructor": "Collins, Lisa",
         "dept": [
@@ -20426,6 +21231,7 @@
         "credits": 1.0
     },
     "12505": {
+        "id": 12505,
         "title": "Feminist Disability Studies",
         "instructor": "von der Emde, Silke",
         "dept": [
