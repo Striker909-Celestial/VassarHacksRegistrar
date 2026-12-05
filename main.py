@@ -1,1 +1,1 @@
-import algorithm.add_student_to_course
+from algorithm.schedule_builder import optimal_schedule_builder

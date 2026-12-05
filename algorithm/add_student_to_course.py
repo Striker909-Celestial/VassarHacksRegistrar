@@ -27,6 +27,11 @@ def add_student_to_course (course : dict, student : dict):
 	student["rankings"].pop(course["id"])
 	if student["credits"] < credits:
 		return False
+	for rule in student["rules"]:
+		if not course["id"] in rule["courses"]:
+			continue
+		elif len(list(set(rule["max_num"]).union(set(student["courses"])))) >= rule["max_num"]:
+			return False
 	compatible_sections = find_compatible_sections(course["sections"], student["times"])
 	if len(compatible_sections) == 0:
 		return False
