@@ -5,6 +5,6 @@ def give_spec_perms (course : dict, student : dict):
 		return False
 	return add_student_to_course(course, student)
 
-def give_spec_perms_all (courses : list, students : list):
-	for course, student in zip(courses, students):
-		give_spec_perms(course, student)
+def give_spec_perms_all (courses : dict, students : dict):
+	for cid, sid in zip(courses.keys(), students.keys()):
+		give_spec_perms(courses[cid], students[sid])
