@@ -40,7 +40,7 @@ for (i, line) in enumerate(lines):
             sections += time_data(next_line)
 
     #make course object
-    id = int(line[192:197])
+    id = line[192:197]
     course = {
         "id": id,
         "title": line[13:43].strip(),
