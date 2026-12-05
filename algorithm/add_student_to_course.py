@@ -32,6 +32,7 @@ def add_student_to_course (course : dict, student : dict):
 	course["size"] += 1
 	course["students"][section].append(student["id"])
 	student["credits"] -= credits
+	student["rankings"].pop(course["id"])
 	student["courses"].append(course["id"])
 	student["times"].extend(course["sections"][section])
 	return True
