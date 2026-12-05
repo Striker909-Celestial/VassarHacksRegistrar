@@ -2,4 +2,6 @@
 name = "vassarhacksregistrar"
 version = "0.1.0"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "tqdm>=4.70.1",
+]
