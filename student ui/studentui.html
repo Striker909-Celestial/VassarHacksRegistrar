@@ -72,7 +72,7 @@
         let pointsRemaining = 12;
         
         function update() {
-            student.name = document.getElementById("name").value;
+            student.name = (document.getElementById("name").value).split(" ").join("_").toLowerCase();
             student.id = parseInt(document.getElementById("studentID").value);
             let newYear = parseInt(document.getElementById("year").value);
             if (newYear > 2 && student.year < 3) pointsRemaining += 3;
@@ -101,7 +101,7 @@
         }
 
         document.getElementById("addCourse").addEventListener("click", () => {
-            let pointsRequest = document.getElementById("coursePoints").value;
+            let pointsRequest = parseInt(document.getElementById("coursePoints").value);
             if (pointsRequest > pointsRemaining) {
                 alert("You are out of points!");
                 return;
@@ -109,9 +109,17 @@
             pointsRemaining -= pointsRequest;
             let courseID = document.getElementById("courseSelect").value;
             student.rankings[courseID] = pointsRequest;
+            const courseDepts = courses[courseID].dept;
+            const inMajor = courseDepts.some(item => student.major.includes(item)); //epic code from internet
+            const inCorr = courseDepts.some(item => student.corr.includes(item)); //epic code from internet
 
             let newLi = document.createElement("li");
-            newLi.innerText = `Added ${courses[courseID].title} for ${pointsRequest} points.`;
+            if (inMajor)
+                newLi.innerText = `Added ${courses[courseID].title} for ${pointsRequest} + 2 points (major bonus).`;
+            else if (inCorr)
+                newLi.innerText = `Added ${courses[courseID].title} for ${pointsRequest} + 1 points (correlate bonus).`;
+            else 
+                newLi.innerText = `Added ${courses[courseID].title} for ${pointsRequest} points.`;
             document.getElementById("courseDisplay").appendChild(newLi);
             update();
         });
@@ -122,9 +130,19 @@
             }
             pointsRemaining -= pointsRequest;
             let courseID = document.getElementById("courseSelect").value;
+            student.rankings[courseID] = pointsRequest;
+            student.spec_perms.push(courseID);
+            const courseDepts = courses[courseID].dept;
+            const inMajor = courseDepts.some(item => student.major.includes(item)); //epic code from internet
+            const inCorr = courseDepts.some(item => student.corr.includes(item)); //epic code from internet
 
             let newLi = document.createElement("li");
-            newLi.innerText = `Added ${courses[courseID].title}  with special permissions for ${pointsRequest} points.`;
+            if (inMajor)
+                newLi.innerText = `Added ${courses[courseID].title} with Special Permissions for ${pointsRequest} + 2 points (major bonus).`;
+            else if (inCorr)
+                newLi.innerText = `Added ${courses[courseID].title} with Special Permissions for ${pointsRequest} + 1 points (correlate bonus).`;
+            else 
+                newLi.innerText = `Added ${courses[courseID].title} with Special Permissions for ${pointsRequest} points.`;
             document.getElementById("courseDisplay").appendChild(newLi);
             update();
         });
