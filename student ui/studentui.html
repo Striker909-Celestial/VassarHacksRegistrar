@@ -74,7 +74,10 @@
         function update() {
             student.name = document.getElementById("name").value;
             student.id = parseInt(document.getElementById("studentID").value);
-            student.year = parseInt(document.getElementById("year").value);
+            let newYear = parseInt(document.getElementById("year").value);
+            if (newYear > 2 && student.year < 3) pointsRemaining += 3;
+            if (newYear < 3 && student.year > 2) pointsRemaining -= 3;
+            student.year = newYear;
             student.major = [];
             student.corr = [];
             student.credits = parseFloat(document.getElementById("credits").value);

@@ -1,4 +1,4 @@
-import json, random
+import json, random, names_generator
 
 HOW_MANY_STUDENTS = 10
 
@@ -60,7 +60,7 @@ for student_num in range(HOW_MANY_STUDENTS):
 
     student = {
         "id": 998000000 + student_num,
-        "name": "Student #" + str(student_num),
+        "name": names_generator.generate_name(style='capital'),
         "year": year,
         "major": list(majors),
         "corr": list(correlates),
