@@ -10,7 +10,18 @@
 # "title"      : str
 # "instructor" : str
 # "dept"       : list str
-# "major_reqs" : list str
+# "prereqs"    : list str
 # "cap"        : int
 # "sections"   : list list class_time
+
+# COURSE OUTPUT
+# -------------
+# "id"         : str
+# "title"      : str
+# "instructor" : str
+# "dept"       : list str
 # "prereqs"    : list str
+# "cap"        : int
+# "size"       : int
+# "sections"   : list list class_time
+# "students"   : list list int
