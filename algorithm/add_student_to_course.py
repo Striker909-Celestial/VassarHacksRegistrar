@@ -23,9 +23,15 @@ def find_compatible_sections (sections : list, student_times : list):
 
 def add_student_to_course (course : dict, student : dict):
 	credits = course["credits"]
+	points = student["rankings"][course["id"]]
 	student["rankings"].pop(course["id"])
 	if student["credits"] < credits:
 		return False
+	for rule in student["rules"]:
+		if not course["id"] in rule["courses"]:
+			continue
+		elif len(list(set(rule["max_num"]).union(set(student["courses"])))) >= rule["max_num"]:
+			return False
 	compatible_sections = find_compatible_sections(course["sections"], student["times"])
 	if len(compatible_sections) == 0:
 		return False
@@ -34,5 +40,6 @@ def add_student_to_course (course : dict, student : dict):
 	student["credits"] -= credits
 	student["courses"].append(course["id"])
 	student["times"].extend(course["sections"][section])
+	student["points"] += points
 	return True
 

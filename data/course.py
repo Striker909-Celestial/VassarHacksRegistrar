@@ -10,10 +10,9 @@
 # "title"      : str
 # "instructor" : str
 # "dept"       : list str
-# "prereqs"    : list str
-# "credits"    : int
 # "cap"        : int
 # "sections"   : list list class_time
+# "credits"    : int
 
 # COURSE OUTPUT
 # -------------
@@ -25,3 +24,20 @@
 # "cap"        : int
 # "sections"   : list list class_time
 # "students"   : list list int
+
+import json
+
+def fetch_course_data (path : str):
+	with open(path) as f:
+		return json.load(f)
+
+def process_course_data (course_data : dict):
+	courses = {}
+	for course in course_data:
+		courses[course["id"]] = course
+		courses[course["id"]].put("students", [[] for i in range(len(course["sections"]))])
+	return courses
+
+def save_course_data (courses : dict, path : str):
+	with open(path, "w") as f:
+		f.write(json.dumps(courses, indent=4))

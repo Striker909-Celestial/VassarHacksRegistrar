@@ -1,5 +1,6 @@
 import random
 from add_student_to_course import add_student_to_course
+from schedule_grader import schedule_grader
 
 def find_student_with_highest_ranking (course_id, student_ids : list, students: dict):
 	m = 0
@@ -36,12 +37,11 @@ def check_all_courses (course_ids : list, courses : dict):
 	for course_id in rem:
 		course_ids.remove(course_id)
 
-def algorithm (courses : dict, students : dict, prune_interval = 25):
+def schedule_builder (courses : dict, students : dict, prune_interval = 25):
 	student_ids = list(students.keys())
 	course_ids = list(courses.keys())
 	i = 0
-	while len(student_ids) > 0 and len(course_ids) > 0:
-		random.shuffle(student_ids)
+	while len(student_ids) > 0 or len(course_ids) > 0:
 		course_id = random.choice(course_ids)
 		student_id = find_student_with_highest_ranking(course_id, student_ids, students)
 		add_student_to_course(courses[course_id], students[student_id])
@@ -49,3 +49,19 @@ def algorithm (courses : dict, students : dict, prune_interval = 25):
 		if i % prune_interval == 0:
 			check_all_students(student_ids, students)
 			check_all_courses(course_ids, courses)
+			random.shuffle(student_ids)
+
+def optimal_schedule_builder (courses : dict, students : dict, ites, prune_interval = 25, target_graded_percentile=0.25):
+	best_grade = 0.0
+	best_student_schedule = None
+	best_course_schedule = None
+	for i in range(ites):
+		courses_copy = dict(courses)
+		students_copy = dict(students)
+		schedule_builder(courses_copy, students_copy, prune_interval)
+		grade = schedule_grader(students_copy, target_graded_percentile)
+		if grade > best_grade:
+			best_grade = grade
+			best_student_schedule = students_copy
+			best_course_schedule = courses_copy
+	return best_grade, best_student_schedule, best_course_schedule
