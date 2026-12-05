@@ -42,6 +42,7 @@ for (i, line) in enumerate(lines):
     #make course object
     id = int(line[192:197])
     course = {
+        "id": id,
         "title": line[13:43].strip(),
         "instructor": line[161:191].strip(),
         "dept": line[107:127].strip().replace(" X", "/").split("/"),
