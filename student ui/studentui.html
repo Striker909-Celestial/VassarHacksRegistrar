@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Preregistration</title>
+    <script type="module">
+        import courses from "../data/courses.json" with { type: "json" };;
+
+        console.log(courses);
+
+        json = {
+                "id": 999000000,
+                "name": "Student",
+                "year": 0,
+                "major": [],
+                "corr": [],
+                "credits": 4.0,
+                "spec_perms": [],
+                "rankings": {},
+                "rules": []
+            };
+
+        function submit() {
+            json.name = document.getElementById("name").value;
+            json.id = document.getElementById("studentID").value;
+            json.year = document.getElementById("year").value;
+            if (document.getElementById("major1").value)
+                json.major.push(document.getElementById("major1").value)
+            if (document.getElementById("major2").value)
+                json.major.push(document.getElementById("major2").value)
+            if (document.getElementById("corr1").value)
+                json.corr.push(document.getElementById("corr1").value)
+            if (document.getElementById("corr2").value)
+                json.corr.push(document.getElementById("corr12").value)
+            json.credits = document.getElementById("credits");
+
+
+            //epic code from internet to download a json
+            const blob = new Blob([JSON.stringify([json], null, 2)], {
+                type: 'application/json',
+            });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = json.name + ".json";
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</head>
+<body>
+    <label for="studentID">
+        <input type="text" id="studentID">
+        Student ID (999 number)
+    </label>
+    <br><br>
+
+    <label for="name">
+        <input type="text" id="name">
+        Name
+    </label>
+    <br><br>
+
+    <label for="year">
+        <select name="year" id="year">
+            <option value=""></option>
+            <option value="1">First Year</option>
+            <option value="2">Sophomore</option>
+            <option value="3">Junior</option>
+            <option value="4">Senior</option>
+        </select>
+        Class Year
+    </label>
+    <br><br>
+    
+    <label for="major1">
+        <select name="major1" id="major1">
+            <option value=""></option>
+            <div class="optionsMajor"></div>
+        </select>
+        Major 1
+    </label>
+    <br><br>
+
+    <label for="major2">
+        <select name="major2" id="major2">
+            <option value=""></option>
+            <div class="optionsMajor"></div>
+        </select>
+        Major 2
+    </label>
+    <br><br>
+
+    <label for="corr1">
+        <select name="corr1" id="corr1">
+            <option value=""></option>
+            <div class="optionsMajor"></div>
+        </select>
+        Correlate 1
+    </label>
+    <br><br>
+
+    <label for="corr2">
+        <select name="corr2" id="corr2">
+            <option value=""></option>
+            <div class="optionsMajor"></div>
+        </select>
+        Correlate 2
+    </label>
+    <br><br>
+
+    <label for="credits">
+        <input type="number" id="credits" min="3.5" max="6.0" step="0.5" value="4">
+        Credits Requested
+    </label>
+    <br><br>
+
+    <button onclick="submit();">Submit</button>
+</body>
+</html>

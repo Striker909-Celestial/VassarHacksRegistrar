@@ -3,7 +3,7 @@ import json
 def time_str_to_minutes(str):
     hours = int(str[0:2])
     minutes = int(str[2:4])
-    pm = 12 if str[4:6] == "PM" else 0
+    pm = 12 if (str[4:6] == "PM" and hours != 12) else 0
     return ((hours + pm) * 60) + minutes
 
 def time_data(line):
@@ -67,7 +67,7 @@ for (i, course) in courses.items():
                     break
             if dupe: continue
             course["sections"] += other_course["sections"]
-for i in range(len(courses), 0):
+for i in reversed(list(courses.keys())):
     if courses[i]["title"] == "":
         courses.pop(i)
 
