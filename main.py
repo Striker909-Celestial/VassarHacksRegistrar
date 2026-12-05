@@ -17,7 +17,7 @@ print(f"Average Credits Requested: {total_credits_requested / len(students_)} pe
 print(f"Average Courses Ranked: {float(total_courses_ranked) / len(students_)} per student")
 
 courses, students = give_spec_perms_all(courses_, students_)
-score, best_students, best_courses = optimal_schedule_builder(courses, students, 100)
+score, best_students, best_courses = optimal_schedule_builder(courses, students, 10)
 
 course.save_course_data(best_courses, "data/best_courses.json")
 student.save_student_data(best_students, "data/best_students.json")
@@ -30,9 +30,12 @@ while s != "q":
 	s = input("Enter a student ID to see their schedule: ")
 	student = best_students[s]
 	print("\nINFORMATION\n--------------------------------------------------------------------------------")
-	print(f"  NAME : {student["name"]}")
-	print(f"  YEAR : {student["year"]}")
-	print(f"  ID   : {s}")
+	print(f"  NAME  : {student["name"]}")
+	print(f"  YEAR  : {student["year"]}")
+	print(f"  ID    : {s}")
+	if len(student["major"]) > 0: print(f"  MAJOR : {", ".join(student["major"])}")
+	else: print("  MAJOR : UNDECLARED")
+	if len(student["corr"]) > 0: print(f"  CORR. : {", ".join(student["corr"])}")
 	print("\nRANKINGS\n--------------------------------------------------------------------------------")
 	for pts, course in sorted(zip(save_rankings[s].values(), save_rankings[s].keys()))[::-1]:
 		title = best_courses[course]["title"]
