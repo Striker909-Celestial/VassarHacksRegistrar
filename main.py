@@ -5,6 +5,7 @@ import data.student as student
 
 courses_ = course.process_course_data(course.fetch_course_data("data/courses.json"))
 students_ = student.process_student_data(student.fetch_student_data("data/student_data"), courses_)
+save_rankings = {id : students_[id]["rankings"].copy() for id in students_}
 
 print(f"Num Courses: {len(courses_)}")
 print(f"Num Students: {len(students_)}")
@@ -23,3 +24,21 @@ student.save_student_data(best_students, "data/best_students.json")
 
 num_courses = sum(len(student["courses"]) for student in best_students.values())
 print (f"Average Courses Per Student: {float(num_courses) / len(best_students)}")
+
+s = ""
+while s != "q":
+	s = input("Enter a student ID to see their schedule: ")
+	student = best_students[s]
+	print("\nINFORMATION\n--------------------------------------------------------------------------------")
+	print(f"  NAME : {student["name"]}")
+	print(f"  YEAR : {student["year"]}")
+	print(f"  ID   : {s}")
+	print("\nRANKINGS\n--------------------------------------------------------------------------------")
+	for pts, course in sorted(zip(save_rankings[s].values(), save_rankings[s].keys()))[::-1]:
+		title = best_courses[course]["title"]
+		print(f"  {title}{" " * (35 - len(title))}: {pts}")
+	print("\nCOURSES\n--------------------------------------------------------------------------------")
+	for course in student["courses"]:
+		title = best_courses[course]["title"]
+		print(f"  {title}")
+	print("\n--------------------------------------------------------------------------------\n")
